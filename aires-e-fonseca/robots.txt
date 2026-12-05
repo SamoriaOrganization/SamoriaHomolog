@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://barbosamuel.github.io/SamoriaHomolog/aires-e-fonseca/sitemap.xml
+Sitemap: https://previa.samoria.com.br/aires-e-fonseca/sitemap.xml

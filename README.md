@@ -1,18 +1,18 @@
 # SamoriaHomolog
 
-Ambiente de homologação: rascunhos, demos da prospecção e versões para o cliente aprovar. O link enviado ao cliente é o do GitHub Pages (`https://barbosamuel.github.io/SamoriaHomolog/<pasta>/`). Depois de pago e aprovado, o site é promovido para o repositório **SamoriaProd**, que publica no domínio do cliente pelo Cloudflare.
+Ambiente de homologação: rascunhos, demos da prospecção e versões para o cliente aprovar. O link enviado ao cliente é `https://previa.samoria.com.br/<pasta>/` (GitHub Pages da organização SamoriaOrganization com domínio próprio; o antigo `barbosamuel.github.io` não funciona mais). Depois de pago e aprovado, o site é promovido para o repositório **SamoriaProd**, que publica no domínio do cliente pelo Cloudflare.
 
 Repositório com os sites de demonstração para o comércio local. Cada site é estático, fica em uma pasta própria e usa apenas caminhos relativos.
 
-| Site | Pasta | Endereço no GitHub Pages |
+| Site | Pasta | Endereço da prévia |
 |---|---|---|
-| Tem de Tudo Lago Azul | `tem-de-tudo/` | https://barbosamuel.github.io/SamoriaHomolog/tem-de-tudo/ |
-| João e Maria | `joao-e-maria/` | https://barbosamuel.github.io/SamoriaHomolog/joao-e-maria/ |
-| João e Maria · versão 2 (carrossel e fotos) | `joao-e-maria-v2/` | https://barbosamuel.github.io/SamoriaHomolog/joao-e-maria-v2/ |
-| Malu Store | `malu-store/` | https://barbosamuel.github.io/SamoriaHomolog/malu-store/ |
-| Malu Store · versão 2 (carrossel e fotos) | `malu-store-v2/` | https://barbosamuel.github.io/SamoriaHomolog/malu-store-v2/ |
-| Aires & Fonseca Inteligência Contábil | `aires-e-fonseca/` | https://barbosamuel.github.io/SamoriaHomolog/aires-e-fonseca/ |
-| Aires & Fonseca (institucional) | `aires-e-fonseca-institucional/` | https://barbosamuel.github.io/SamoriaHomolog/aires-e-fonseca-institucional/ |
+| Tem de Tudo Lago Azul | `tem-de-tudo/` | https://previa.samoria.com.br/tem-de-tudo/ |
+| João e Maria | `joao-e-maria/` | https://previa.samoria.com.br/joao-e-maria/ |
+| João e Maria · versão 2 (carrossel e fotos) | `joao-e-maria-v2/` | https://previa.samoria.com.br/joao-e-maria-v2/ |
+| Malu Store | `malu-store/` | https://previa.samoria.com.br/malu-store/ |
+| Malu Store · versão 2 (carrossel e fotos) | `malu-store-v2/` | https://previa.samoria.com.br/malu-store-v2/ |
+| Aires & Fonseca Inteligência Contábil | `aires-e-fonseca/` | https://previa.samoria.com.br/aires-e-fonseca/ |
+| Aires & Fonseca (institucional) | `aires-e-fonseca-institucional/` | https://previa.samoria.com.br/aires-e-fonseca-institucional/ |
 
 A raiz (`index.html`) é só um índice com links para os sites.
 

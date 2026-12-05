@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://barbosamuel.github.io/SamoriaHomolog/malu-store/sitemap.xml
+Sitemap: https://previa.samoria.com.br/malu-store/sitemap.xml
