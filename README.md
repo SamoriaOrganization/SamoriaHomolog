@@ -37,6 +37,12 @@ A raiz (`index.html`) é só um índice com links para os sites.
 ## Demos da prospecção
 Pasta `demo-<nome-do-negocio>/`, com `<meta name="robots" content="noindex">` e o aviso de prévia. **Não** adicionar card no `index.html` da raiz. Apagar a pasta após 30 dias sem resposta.
 
+Padrão visual: como as versões 2 do João e Maria e da Malu Store (fotos do Pexels com crédito no rodapé + motion design, respeitando `prefers-reduced-motion`).
+
+| Demo | Segmento (modelo) | Criada | Pendências |
+|---|---|---|---|
+| `demo-dr-gustavo-lobo/` | Clínica médica / consultório | 05/12/2026 | Confirmar com o médico: "membro da SBOT e da SBRATE" e "mais de dez anos em Catalão" (vêm da bio do Instagram), lista de condições tratadas, convênios (Doctoralia) e se também atende na R. Dr. Pedro Ludovico, 526. Fotos do Pexels carregadas direto de images.pexels.com (a rede de trabalho não deixou baixar). Registro obrigatório do CFM (nome, MÉDICO, CRM, especialidade e RQE) no topo e no rodapé. |
+
 ## SEO e publicação em produção (SamoriaProd)
 Cada pasta já traz `404.html`, `robots.txt`, `sitemap.xml`, canonical, Open Graph e dados estruturados (JSON-LD). Aqui tudo aponta para o endereço do GitHub Pages.
 
