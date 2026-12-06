@@ -1,6 +1,6 @@
 /* ===== Kit de prévias Samoria: estrutura comum (cores vêm das variáveis de cada site) ===== */
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden}
 body{margin:0;font:400 1.0625rem/1.65 var(--corpo);color:var(--tinta);background:var(--fundo);overflow-x:clip}
 img{max-width:100%;display:block}
 [hidden]{display:none!important}
