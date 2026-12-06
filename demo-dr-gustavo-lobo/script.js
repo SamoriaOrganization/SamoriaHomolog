@@ -101,3 +101,17 @@ if ("IntersectionObserver" in window && !calmo) {
 } else {
   alvos.forEach((el) => el.classList.add("visivel"));
 }
+
+// Balão do WhatsApp: "digitando..." e depois o convite; some sozinho e volta ao passar o mouse
+const balao = document.querySelector(".wa-balao");
+const botaoWa = document.querySelector(".wa-botao");
+if (balao) {
+  const mostrar = (tempo) => {
+    balao.classList.add("mostra", "digitando");
+    setTimeout(() => balao.classList.remove("digitando"), calmo ? 0 : 1400);
+    clearTimeout(balao._t);
+    balao._t = setTimeout(() => balao.classList.remove("mostra"), tempo);
+  };
+  setTimeout(() => mostrar(8000), innerWidth < 700 ? 7000 : 3500);
+  botaoWa.addEventListener("mouseenter", () => mostrar(4000));
+}

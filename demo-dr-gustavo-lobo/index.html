@@ -8,13 +8,13 @@
   <meta name="description" content="Dr. Gustavo Lobo Ferreira, médico ortopedista e traumatologista em Catalão-GO, com atuação em ombro e cotovelo. Entenda a dor no ombro e agende pelo WhatsApp.">
   <meta property="og:title" content="Dr. Gustavo Lobo Ferreira · Ombro e cotovelo em Catalão-GO">
   <meta property="og:description" content="Dor no ombro, lesões do manguito, luxação, artrose e prótese de ombro. Consultório em Catalão.">
-  <meta property="og:image" content="https://images.pexels.com/photos/8219055/pexels-photo-8219055.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+  <meta property="og:image" content="https://previa.samoria.com.br/demo-dr-gustavo-lobo/img/dr-gustavo-cirurgia.webp">
   <meta property="og:url" content="https://previa.samoria.com.br/demo-dr-gustavo-lobo/">
   <meta name="theme-color" content="#081a2b">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://images.pexels.com">
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/dr-gustavo-cirurgia.webp">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -39,6 +39,7 @@
       </a>
       <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
       <nav id="menu" class="menu" aria-label="Seções">
+        <a href="#sobre">O médico</a>
         <a href="#entenda">Entenda a dor</a>
         <a href="#onde-doi">Onde dói?</a>
         <a href="#tratamentos">Tratamentos</a>
@@ -50,106 +51,154 @@
 
   <main id="conteudo">
 
-    <!-- ABERTURA: prótese reversa de ombro em 3D -->
+    <!-- ABERTURA: o médico em cirurgia -->
     <section class="hero" id="inicio">
-      <div class="hero__grade" aria-hidden="true"></div>
+      <figure class="hero__foto">
+        <img src="img/dr-gustavo-cirurgia.webp" alt="Dr. Gustavo Lobo Ferreira durante uma cirurgia de ombro por vídeo" width="1080" height="1718" fetchpriority="high">
+        <figcaption class="chip chip--1"><i aria-hidden="true"></i>Reparo do manguito rotador por vídeo</figcaption>
+        <figcaption class="chip chip--2"><strong>4,9</strong> no Google · 423 avaliações</figcaption>
+      </figure>
       <div class="hero__in">
         <div class="hero__texto">
-          <p class="hero__selo">Ortopedista e traumatologista em Catalão-GO</p>
-          <h1 class="letras">Cuidado completo para o seu ombro</h1>
-          <p class="hero__sub">Dor ao levantar o braço, perda de força, ombro que sai do lugar ou desgaste da articulação. Do diagnóstico ao tratamento, incluindo cirurgia por vídeo e prótese, quando indicadas.</p>
+          <p class="hero__selo">Ortopedia do ombro e do cotovelo · Catalão-GO</p>
+          <h1><span class="hero__dr">Dr.</span> <span class="letras">Gustavo Lobo Ferreira</span></h1>
+          <p class="hero__sub">Cuidado completo para quem sente dor no ombro ou no cotovelo: avaliação cuidadosa, tratamento sem cirurgia sempre que possível e, quando indicada, cirurgia por vídeo ou prótese.</p>
           <div class="hero__acoes">
             <a class="btn btn--wa" data-wa="Gostaria de agendar uma consulta." href="#">Agendar pelo WhatsApp</a>
             <a class="btn btn--vidro" href="#entenda">Entender minha dor</a>
           </div>
           <ul class="hero__provas">
-            <li><strong>4,9</strong><span>nota no Google, 423 avaliações</span></li>
             <li><strong>Ombro e cotovelo</strong><span>área de atuação</span></li>
+            <li><strong>CRM-GO 16725</strong><span>RQE 10680</span></li>
           </ul>
         </div>
-
-        <figure class="palco" data-protese aria-label="Modelo 3D de uma prótese reversa de ombro. Arraste para girar.">
-          <span class="rotulo" data-peca="esfera">Glenosfera<small>fixada na escápula</small></span>
-          <span class="rotulo" data-peca="copo">Inserto<small>superfície de deslize</small></span>
-          <span class="rotulo" data-peca="haste">Haste umeral<small>dentro do úmero</small></span>
-          <figcaption>Prótese reversa de ombro, uma das opções para artrose avançada e lesões extensas do manguito. <em>Arraste para girar.</em></figcaption>
-          <svg class="palco__reserva" viewBox="0 0 200 300" aria-hidden="true"><path d="M100 40a40 40 0 0 1 40 40H60a40 40 0 0 1 40-40z" fill="#dfe6ec"/><rect x="58" y="86" width="84" height="22" rx="6" fill="#f3f6f8"/><path d="M70 112h60l-14 160h-32z" fill="#9aa5af"/></svg>
-        </figure>
       </div>
-      <a class="hero__descer" href="#entenda" aria-label="Rolar para entender a dor no ombro"><span></span></a>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="secao sobre-sec" id="sobre">
+      <div class="secao__in sobre">
+        <div class="sobre__foto" data-revela>
+          <span class="sobre__aneis" aria-hidden="true"><i></i><i></i><i></i></span>
+          <img src="img/dr-gustavo-jaleco.webp" alt="Dr. Gustavo Lobo Ferreira de jaleco no consultório" width="1012" height="1141" loading="lazy">
+          <p class="sobre__placa"><strong>Dr. Gustavo Lobo Ferreira</strong>Médico ortopedista e traumatologista</p>
+        </div>
+        <div class="sobre__txt">
+          <h2 class="titulo" data-revela>Atenção do primeiro exame até a volta às atividades</h2>
+          <p data-revela>O Dr. Gustavo dedica sua atuação ao ombro e ao cotovelo e atende em Catalão há mais de dez anos. Em cada consulta, explica com calma o que está acontecendo, mostra os exames e discute as opções antes de qualquer decisão.</p>
+          <dl class="fatos" data-revela>
+            <div><dt>Especialidade</dt><dd>Ortopedia e Traumatologia</dd></div>
+            <div><dt>Área de atuação</dt><dd>Ombro e cotovelo</dd></div>
+            <div><dt>Sociedades</dt><dd>SBOT e SBRATE</dd></div>
+            <div><dt>Cirurgias</dt><dd>Hospital São Nicolau</dd></div>
+          </dl>
+          <a class="btn btn--azul" data-wa="Gostaria de agendar uma consulta." href="#" data-revela>Marcar uma consulta</a>
+        </div>
+      </div>
     </section>
 
     <!-- ENTENDA A DOR: ilustração anatômica que muda conforme a rolagem -->
     <section class="entenda" id="entenda">
+      <header class="entenda__cab">
+        <h2 class="titulo titulo--claro" data-revela>Entenda a dor no ombro</h2>
+        <p data-revela>Role a página e veja, por dentro, o que acontece em cada problema.</p>
+      </header>
       <div class="entenda__in">
         <div class="entenda__fig">
           <svg class="ombro" viewBox="0 0 520 600" role="img" aria-labelledby="ombro-t" data-passo="0">
-            <title id="ombro-t">Ilustração do ombro mostrando ossos, tendão do manguito rotador e bursa</title>
+            <title id="ombro-t">Ilustração do ombro em estilo de radiografia, com ossos, tendão do manguito rotador, bursa e músculo deltoide</title>
             <defs>
-              <radialGradient id="dor" cx="50%" cy="50%" r="50%">
-                <stop offset="0" stop-color="#ff5d4f" stop-opacity=".95"/>
-                <stop offset=".45" stop-color="#ff5d4f" stop-opacity=".45"/>
-                <stop offset="1" stop-color="#ff5d4f" stop-opacity="0"/>
+              <filter id="trab" x="0" y="0" width="100%" height="100%">
+                <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4" result="ruido"/>
+                <feColorMatrix in="ruido" type="matrix" values="0 0 0 0 .55  0 0 0 0 .7  0 0 0 0 .85  0 0 0 -.9 .75" result="textura"/>
+                <feComposite in="textura" in2="SourceGraphic" operator="in" result="dentro"/>
+                <feBlend in="SourceGraphic" in2="dentro" mode="multiply"/>
+              </filter>
+              <radialGradient id="g-osso" cx="40%" cy="35%" r="75%">
+                <stop offset="0" stop-color="#f4f8fc"/><stop offset=".6" stop-color="#c9daea"/><stop offset="1" stop-color="#8fb0cc"/>
               </radialGradient>
-              <linearGradient id="osso" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#f4efe4"/><stop offset="1" stop-color="#d9cfbd"/>
+              <linearGradient id="g-musculo" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#c94a4a" stop-opacity=".55"/><stop offset="1" stop-color="#e88a7a" stop-opacity=".35"/>
               </linearGradient>
+              <linearGradient id="g-tendao" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#e88a7a"/><stop offset=".45" stop-color="#f3e6dc"/><stop offset="1" stop-color="#fbf6f0"/>
+              </linearGradient>
+              <radialGradient id="dor" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#ff5d4f" stop-opacity=".95"/><stop offset=".45" stop-color="#ff5d4f" stop-opacity=".4"/><stop offset="1" stop-color="#ff5d4f" stop-opacity="0"/>
+              </radialGradient>
             </defs>
-            <path class="pele" d="M30 24 C90 44 140 92 200 120 C258 146 332 136 388 160 C444 184 470 238 472 304 L480 600 L336 600 L334 372 C292 392 246 400 196 408 L30 430 Z"/>
-            <path class="deltoide" d="M300 150 C350 138 418 160 446 214 C468 258 462 318 432 372 C408 330 392 290 372 262 C352 232 326 196 300 176 Z"/>
-            <path class="osso clavicula" d="M64 126 C140 148 226 150 296 160 C318 163 334 160 346 154"/>
-            <path class="osso-f escapula" d="M296 176 C286 232 276 300 226 388 L172 366 C214 300 244 238 266 186 Z"/>
-            <path class="osso-f acromio" d="M292 158 L344 146 C366 144 380 156 378 168 C350 174 322 176 296 178 Z"/>
-            <path class="cartilagem glenoide" d="M300 204 C314 220 314 252 300 268"/>
-            <ellipse class="bursa" cx="350" cy="186" rx="30" ry="8"/>
+
+            <path class="pele" d="M20 40 C80 64 140 108 200 128 C262 146 340 126 400 150 C452 172 482 232 484 304 L490 600 L334 600 L332 380 C292 398 244 408 196 414 L20 434 Z"/>
+
+            <!-- escápula e clavícula -->
+            <path class="osso escapula" filter="url(#trab)" d="M206 170 C240 166 274 172 302 188 C304 228 296 264 284 300 C262 362 226 424 194 472 C184 484 168 478 168 462 C170 380 188 300 196 240 C200 210 202 188 206 170 Z"/>
+            <path class="osso coracoide" filter="url(#trab)" d="M258 196 C280 182 306 186 318 200 C320 208 312 212 304 208 C292 202 278 202 268 206 Z"/>
+            <path class="osso clavicula" filter="url(#trab)" d="M36 146 C90 124 160 136 210 146 C256 154 294 142 334 134 L340 152 C298 162 258 174 208 166 C158 158 92 150 40 170 Z"/>
+            <path class="osso acromio" filter="url(#trab)" d="M272 152 C304 136 350 130 384 144 C396 150 392 166 378 168 C348 168 320 170 292 180 Z"/>
+            <path class="cartilagem glenoide" d="M298 196 C314 216 318 258 302 280"/>
+
+            <!-- músculo supraespinal e tendão -->
+            <path class="musculo supra" d="M206 172 C240 160 290 162 326 172 C312 182 286 186 256 188 C238 190 220 192 208 196 Z"/>
+            <g class="tendao inteiro"><path d="M300 178 C330 172 364 182 396 206 L390 216 C362 196 332 188 302 190 Z"/></g>
+            <g class="tendao parte-a"><path d="M300 178 C318 175 334 176 346 180 L344 190 C330 188 316 188 302 190 Z"/><path class="fios" d="M346 180 l6 -3 M346 184 l8 1 M345 189 l6 4"/></g>
+            <g class="tendao parte-b"><path d="M366 188 C378 194 388 200 396 206 L390 216 C382 208 372 202 362 198 Z"/><path class="fios" d="M366 188 l-6 -4 M364 193 l-8 0 M362 198 l-6 4"/></g>
+            <ellipse class="bursa" cx="350" cy="176" rx="30" ry="6"/>
+
+            <!-- úmero -->
             <g class="umero">
-              <path class="osso-f diafise" d="M318 262 C324 380 326 480 330 600 L376 600 C378 480 382 380 384 262 Z"/>
-              <circle class="osso-f cabeca" cx="345" cy="236" r="44"/>
-              <circle class="osso-f tuberculo" cx="384" cy="222" r="16"/>
-              <path class="cartilagem cart-umero" d="M313 206 A44 44 0 0 0 313 266"/>
-              <g class="osteofitos"><path d="M328 278 l6 14 l7 -12"/><path d="M300 270 l-12 8 l12 4"/><path d="M302 200 l-12 -6 l10 -6"/></g>
+              <path class="osso" filter="url(#trab)" d="M306 252 C300 226 312 198 340 192 C364 186 388 194 400 210 C410 226 406 248 396 266 C390 304 388 364 386 600 L336 600 C336 420 330 330 318 294 C312 280 308 266 306 252 Z"/>
+              <path class="cartilagem cart-umero" d="M314 212 C300 236 302 266 318 286"/>
+              <path class="colo" d="M318 292 C340 280 370 274 396 268"/>
+              <g class="osteofitos"><path d="M322 290 l-10 12 l14 -2 Z"/><path d="M336 292 l-2 14 l8 -10 Z"/><path d="M300 276 l-12 10 l14 0 Z"/><path d="M300 198 l-12 -8 l14 -4 Z"/></g>
             </g>
-            <path class="tendao inteiro" d="M248 188 C298 176 352 178 392 210"/>
-            <path class="tendao parte-a" d="M248 188 C284 179 314 177 336 181"/>
-            <path class="tendao parte-b" d="M356 186 C370 192 382 200 392 210"/>
-            <circle class="brilho" cx="0" cy="0" r="70" fill="url(#dor)"/>
+
+            <!-- deltoide por cima -->
+            <path class="musculo deltoide" d="M288 142 C350 116 432 140 454 200 C472 252 452 322 412 384 C404 392 396 388 396 380 C400 320 404 262 394 222 C374 184 330 168 290 164 Z"/>
+
+            <circle class="brilho" cx="0" cy="0" r="66" fill="url(#dor)"/>
             <g class="rotulos">
-              <text class="r r0" x="62" y="112">Clavícula</text>
-              <text class="r r0" x="352" y="134">Acrômio</text>
-              <text class="r r0 r1" x="168" y="210">Manguito rotador</text>
-              <text class="r r0 r1" x="398" y="190">Bursa</text>
-              <text class="r r0" x="400" y="252">Cabeça do úmero</text>
-              <text class="r r0" x="190" y="300">Escápula</text>
-              <text class="r r2" x="168" y="210">Tendão rompido</text>
-              <text class="r r3" x="398" y="330">Fora do encaixe</text>
-              <text class="r r4" x="398" y="300">Cartilagem gasta</text>
-              <text class="r r4" x="232" y="262">Bicos de papagaio</text>
+              <text class="r r0" x="48" y="122">Clavícula</text>
+              <text class="r r0" x="372" y="126">Acrômio</text>
+              <text class="r r0 r1" x="150" y="158">Supraespinal</text>
+              <text class="r r0 r1" x="420" y="174">Bursa</text>
+              <text class="r r0" x="214" y="226">Coracoide</text>
+              <text class="r r0" x="418" y="262">Úmero</text>
+              <text class="r r0" x="186" y="330">Escápula</text>
+              <text class="r r0" x="430" y="330">Deltoide</text>
+              <text class="r r2" x="150" y="158">Tendão rompido</text>
+              <text class="r r3" x="188" y="356">Fora do encaixe</text>
+              <text class="r r4" x="420" y="236">Cartilagem gasta</text>
+              <text class="r r4" x="176" y="314">Bicos de papagaio</text>
             </g>
           </svg>
           <ol class="entenda__barra" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol>
         </div>
 
         <div class="entenda__passos">
-          <h2 class="titulo titulo--claro">Entenda a dor no ombro</h2>
           <article class="passo" data-passo="0">
+            <span class="passo__n">1 de 5</span>
             <h3>Como o ombro funciona</h3>
-            <p>É a articulação com mais movimento do corpo. A cabeça do úmero, que é uma esfera, se apoia numa superfície rasa da escápula. Quem segura tudo no lugar são os tendões do <strong>manguito rotador</strong>, que passam por um espaço estreito embaixo do acrômio. Entre eles fica a <strong>bursa</strong>, uma bolsa que reduz o atrito.</p>
+            <p>É a articulação com mais movimento do corpo. A cabeça do úmero se apoia numa superfície rasa da escápula, a glenoide. Quem segura tudo no lugar são os tendões do <strong>manguito rotador</strong>, como o supraespinal, que passa por um espaço estreito embaixo do acrômio. Entre eles fica a <strong>bursa</strong>, uma bolsa que reduz o atrito.</p>
           </article>
           <article class="passo" data-passo="1">
+            <span class="passo__n">2 de 5</span>
             <h3>Impacto, bursite e tendinite</h3>
-            <p>Ao levantar o braço, o espaço embaixo do acrômio diminui. Com esforço repetido, postura ou idade, o tendão e a bursa passam a ser pressionados e inflamam. A dor costuma aparecer na lateral do ombro, piora ao erguer o braço e muitas vezes acorda a pessoa à noite.</p>
+            <p>Ao levantar o braço, o úmero sobe e o espaço embaixo do acrômio diminui. Com esforço repetido, postura ou idade, o tendão e a bursa passam a ser pressionados e inflamam. A dor costuma aparecer na lateral do ombro, piora ao erguer o braço e muitas vezes acorda a pessoa à noite.</p>
           </article>
           <article class="passo" data-passo="2">
+            <span class="passo__n">3 de 5</span>
             <h3>Lesão do manguito rotador</h3>
-            <p>Com o tempo, ou após uma queda, o tendão pode se desgastar até romper. Além da dor, surge a <strong>perda de força</strong>: fica difícil pentear o cabelo ou pegar algo no alto. Quanto antes a lesão é avaliada, mais opções de tratamento existem.</p>
+            <p>Com o tempo, ou após uma queda, o tendão pode se desgastar até romper perto de onde se prende no úmero. Além da dor, surge a <strong>perda de força</strong>: fica difícil pentear o cabelo ou pegar algo no alto. Quanto antes a lesão é avaliada, mais opções de tratamento existem.</p>
           </article>
           <article class="passo" data-passo="3">
+            <span class="passo__n">4 de 5</span>
             <h3>Luxação e instabilidade</h3>
-            <p>Num trauma, a cabeça do úmero pode sair do encaixe. Depois da primeira vez, o ombro pode ficar instável e "sair do lugar" de novo em movimentos simples, principalmente em pessoas jovens e ativas.</p>
+            <p>Num trauma, a cabeça do úmero sai da glenoide, quase sempre para a frente e para baixo. Depois da primeira vez, o ombro pode ficar instável e "sair do lugar" de novo em movimentos simples, principalmente em pessoas jovens e ativas.</p>
           </article>
           <article class="passo" data-passo="4">
+            <span class="passo__n">5 de 5</span>
             <h3>Artrose do ombro</h3>
-            <p>A cartilagem que cobre os ossos se desgasta e a articulação perde o deslize. Aparecem dor constante, rigidez, estalos e os "bicos de papagaio". Nos casos avançados, a prótese de ombro é uma das alternativas.</p>
+            <p>A cartilagem que cobre os ossos se desgasta, o espaço da articulação diminui e aparecem os "bicos de papagaio". O resultado é dor constante, rigidez e estalos. Nos casos avançados, a prótese de ombro é uma das alternativas.</p>
           </article>
           <aside class="alerta">
             <h3>Quando procurar o ortopedista</h3>
@@ -166,7 +215,7 @@
       </div>
     </section>
 
-    <!-- ONDE DÓI? mapa interativo -->
+    <!-- ONDE DÓI? -->
     <section class="secao" id="onde-doi">
       <div class="secao__in doi">
         <div class="doi__intro">
@@ -175,7 +224,7 @@
           <div class="doi__painel" aria-live="polite">
             <h3 data-doi-titulo>Escolha um ponto na figura</h3>
             <p data-doi-texto>Os pontos pulsando ficam no ombro e no cotovelo, as regiões que o Dr. Gustavo mais atende.</p>
-            <a class="btn btn--wa btn--sm" data-wa-doi data-wa="Gostaria de agendar uma avaliação." href="#" hidden>Falar sobre essa dor</a>
+            <a class="btn btn--wa btn--sm" data-wa-doi href="#" hidden>Falar sobre essa dor</a>
           </div>
         </div>
         <div class="doi__corpo" data-revela>
@@ -207,7 +256,22 @@
           </article>
           <article class="trat trat--destaque" data-revela>
             <div class="trat__video" aria-hidden="true">
-              <svg viewBox="0 0 300 200"><circle cx="150" cy="100" r="78" class="lente"/><path class="tendao-v" d="M80 112 C120 92 180 92 222 116"/><circle class="luz" cx="150" cy="100" r="78"/><line class="ponteira" x1="300" y1="30" x2="196" y2="88"/></svg>
+              <svg viewBox="0 0 300 225">
+                <defs>
+                  <radialGradient id="campo" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#f2c9bd"/><stop offset=".55" stop-color="#d98f86"/><stop offset="1" stop-color="#5a1f22"/></radialGradient>
+                  <clipPath id="lente"><circle cx="150" cy="112" r="92"/></clipPath>
+                </defs>
+                <rect width="300" height="225" fill="#04111d"/>
+                <g clip-path="url(#lente)">
+                  <rect width="300" height="225" fill="url(#campo)"/>
+                  <g class="fibras"><path d="M40 150 C110 120 190 120 270 150"/><path d="M40 162 C110 134 190 134 270 162"/><path d="M40 174 C110 148 190 148 270 174"/><path d="M40 138 C110 106 190 106 270 138"/></g>
+                  <path class="osso-v" d="M30 70 C110 40 200 40 280 70 L280 20 L30 20 Z"/>
+                  <path class="sutura" d="M120 132 C130 96 150 84 168 88"/>
+                  <g class="sonda"><line x1="300" y1="10" x2="182" y2="96"/><circle cx="182" cy="96" r="6"/></g>
+                </g>
+                <circle cx="150" cy="112" r="92" fill="none" stroke="#1d3a55" stroke-width="5"/>
+                <text x="18" y="214" class="hud">ARTROSCOPIA · OMBRO</text>
+              </svg>
             </div>
             <div class="trat__txt">
               <h3>Cirurgia por vídeo</h3>
@@ -218,12 +282,40 @@
             <img src="https://images.pexels.com/photos/7723513/pexels-photo-7723513.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Colagem de radiografias de ossos em tons de azul" loading="lazy">
             <div class="trat__txt">
               <h3>Prótese de ombro</h3>
-              <p>Para artrose avançada, fraturas complexas e lesões extensas do manguito. A prótese substitui as superfícies gastas, como o modelo 3D lá no início da página.</p>
+              <p>Para artrose avançada, fraturas complexas e lesões extensas do manguito. Veja logo abaixo como uma prótese reversa se encaixa no ombro.</p>
             </div>
           </article>
         </div>
+      </div>
+    </section>
 
-        <h3 class="sub-titulo" data-revela>Cotovelo e traumas</h3>
+    <!-- PRÓTESE EM 3D -->
+    <section class="protese" id="protese">
+      <div class="protese__in">
+        <figure class="palco" data-protese aria-label="Modelo 3D de uma prótese reversa de ombro dentro dos ossos. Arraste para girar.">
+          <span class="rotulo" data-peca="esfera">Glenosfera<small>presa na escápula</small></span>
+          <span class="rotulo" data-peca="copo">Inserto<small>onde a esfera desliza</small></span>
+          <span class="rotulo" data-peca="haste">Haste<small>dentro do úmero</small></span>
+          <figcaption>Modelo ilustrativo. <em>Arraste para girar.</em></figcaption>
+          <svg class="palco__reserva" viewBox="0 0 200 300" aria-hidden="true"><path d="M100 40a40 40 0 0 1 40 40H60a40 40 0 0 1 40-40z" fill="#dfe6ec"/><rect x="58" y="86" width="84" height="22" rx="6" fill="#f3f6f8"/><path d="M70 112h60l-14 160h-32z" fill="#9aa5af"/></svg>
+        </figure>
+        <div class="protese__txt">
+          <h2 class="titulo titulo--claro" data-revela>Como funciona a prótese reversa de ombro</h2>
+          <p data-revela>Quando a artrose é avançada ou o manguito rotador não tem mais conserto, a prótese reversa inverte o desenho natural do ombro: a esfera passa a ficar presa na escápula e o copo fica no úmero.</p>
+          <p data-revela>Com isso, o músculo deltoide assume o trabalho de levantar o braço, e o paciente pode recuperar movimento e alívio da dor, conforme cada caso.</p>
+          <ul class="protese__lista" data-revela>
+            <li><strong>Glenosfera</strong> metálica e polida, fixada na escápula com parafusos</li>
+            <li><strong>Inserto</strong> de polietileno, a superfície onde a esfera desliza</li>
+            <li><strong>Haste</strong> de titânio, encaixada dentro do úmero</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- COTOVELO -->
+    <section class="secao">
+      <div class="secao__in">
+        <h2 class="titulo" data-revela>Cotovelo e traumas</h2>
         <div class="cotovelo" data-revela>
           <img src="https://images.pexels.com/photos/4085452/pexels-photo-4085452.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Profissional de saúde aplicando fita no cotovelo de um paciente" loading="lazy">
           <ul>
@@ -236,30 +328,8 @@
       </div>
     </section>
 
-    <!-- SOBRE -->
-    <section class="secao secao--noite" id="sobre">
-      <div class="secao__in sobre">
-        <div class="sobre__cartao" data-revela>
-          <span class="sobre__mono" aria-hidden="true">GL</span>
-          <p class="sobre__nome">Dr. Gustavo Lobo Ferreira</p>
-          <p>Médico ortopedista e traumatologista</p>
-          <p class="sobre__num">CRM-GO 16725 · RQE 10680</p>
-        </div>
-        <div class="sobre__txt">
-          <h2 class="titulo titulo--claro" data-revela>Atenção do primeiro exame até a volta às atividades</h2>
-          <p data-revela>O Dr. Gustavo dedica sua atuação ao ombro e ao cotovelo e atende em Catalão há mais de dez anos. Em cada consulta, explica com calma o que está acontecendo, mostra os exames e discute as opções antes de qualquer decisão.</p>
-          <dl class="fatos" data-revela>
-            <div><dt>Especialidade</dt><dd>Ortopedia e Traumatologia</dd></div>
-            <div><dt>Área de atuação</dt><dd>Ombro e cotovelo</dd></div>
-            <div><dt>Sociedades</dt><dd>SBOT e SBRATE</dd></div>
-            <div><dt>Cirurgias</dt><dd>Hospital São Nicolau</dd></div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
     <!-- AGENDAR -->
-    <section class="secao" id="agendar">
+    <section class="secao secao--gelo" id="agendar">
       <div class="secao__in">
         <h2 class="titulo" data-revela>Como agendar</h2>
         <ol class="passos">
@@ -277,14 +347,16 @@
     </section>
 
     <!-- CONSULTÓRIO -->
-    <section class="secao secao--gelo" id="local">
+    <section class="secao" id="local">
       <div class="secao__in local">
         <div class="local__txt">
+          <figure class="local__foto" data-revela>
+            <img src="img/dr-gustavo-consultorio.webp" alt="Dr. Gustavo Lobo Ferreira em sua mesa no consultório" width="1620" height="1209" loading="lazy">
+          </figure>
           <h2 class="titulo" data-revela>Consultório</h2>
           <address data-revela>
             Rua Dr. Pedro Ludovico, 526<br>
-            Setor Central, Catalão-GO<br>
-            CEP 75701-470
+            Setor Central, Catalão-GO, CEP 75701-470
           </address>
           <p data-revela>Consultas com horário marcado. As cirurgias são feitas no Hospital São Nicolau, na Rua Nilo Margon, 63.</p>
           <div class="local__acoes" data-revela>
@@ -308,15 +380,19 @@
       </div>
       <div class="rodape__aviso">
         <p>As informações deste site são educativas e não substituem a consulta médica.</p>
-        <p>Ilustrações e modelo 3D feitos para este site. Fotos do Pexels, por Danik Prihodko, Stephanie Allen e Tara Winstead.</p>
+        <p>Fotos do Dr. Gustavo: perfil público dele no Google. Ilustrações e modelo 3D feitos para este site. Outras fotos do Pexels, por Danik Prihodko, Stephanie Allen e Tara Winstead.</p>
         <p>Prévia criada pela <a href="https://samoria.com.br" target="_blank" rel="noopener">Samoria</a>, Catalão-GO.</p>
       </div>
     </div>
   </footer>
 
-  <a class="wa-flutuante" data-wa="Gostaria de agendar uma consulta." href="#" aria-label="Agendar pelo WhatsApp">
-    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.5z"/></svg>
-  </a>
+  <div class="wa-flutuante">
+    <p class="wa-balao" role="status"><span class="wa-digitando" aria-hidden="true"><i></i><i></i><i></i></span><span class="wa-texto">Olá! Quer agendar sua consulta?</span></p>
+    <a class="wa-botao" data-wa="Gostaria de agendar uma consulta." href="#" aria-label="Agendar pelo WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.5z"/></svg>
+      <span class="wa-onda" aria-hidden="true"></span><span class="wa-onda wa-onda--2" aria-hidden="true"></span>
+    </a>
+  </div>
 
   <script src="script.js"></script>
   <script type="module" src="protese.js"></script>
