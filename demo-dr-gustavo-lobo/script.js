@@ -1,13 +1,14 @@
-// Prévia Samoria · Dr. Gustavo Lobo Ferreira
-// Modelo "clínica médica": troque WA_NUMERO, WA_PREFIXO e os textos do HTML.
+// Prévia Samoria · Dr. Gustavo Lobo Ferreira (v2)
+// Modelo "ortopedia/ombro": troque WA_NUMERO, WA_PREFIXO e os textos do HTML.
 const WA_NUMERO = "5564999001796";
 const WA_PREFIXO = "Olá, vim pelo site do Dr. Gustavo Lobo.";
-const calmo = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const calmo = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// WhatsApp com mensagem pronta
+function linkWa(texto) {
+  return "https://wa.me/" + WA_NUMERO + "?text=" + encodeURIComponent((WA_PREFIXO + " " + (texto || "")).trim());
+}
 document.querySelectorAll("a[data-wa]").forEach((a) => {
-  const t = (WA_PREFIXO + " " + (a.dataset.wa || "")).trim();
-  a.href = "https://wa.me/" + WA_NUMERO + "?text=" + encodeURIComponent(t);
+  a.href = linkWa(a.dataset.wa);
   a.target = "_blank";
   a.rel = "noopener";
 });
@@ -20,21 +21,12 @@ btnMenu.addEventListener("click", () => {
   btnMenu.setAttribute("aria-expanded", String(!aberto));
   menu.classList.toggle("aberto", !aberto);
 });
-menu.querySelectorAll("a").forEach((a) =>
-  a.addEventListener("click", () => {
-    menu.classList.remove("aberto");
-    btnMenu.setAttribute("aria-expanded", "false");
-  })
-);
+menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => {
+  menu.classList.remove("aberto");
+  btnMenu.setAttribute("aria-expanded", "false");
+}));
 
-// Cabeçalho com linha ao rolar
-const topo = document.querySelector(".topo");
-addEventListener("scroll", () => topo.classList.toggle("rolou", scrollY > 10), { passive: true });
-
-// Começa sem slide ativo para a primeira entrada também animar
-document.querySelectorAll(".slide").forEach((s) => s.classList.remove("ativo"));
-
-// Títulos letra por letra (palavras não quebram no meio)
+// Título da abertura letra por letra
 document.querySelectorAll(".letras").forEach((h) => {
   const texto = h.textContent.trim();
   h.setAttribute("aria-label", texto);
@@ -54,65 +46,49 @@ document.querySelectorAll(".letras").forEach((h) => {
     h.appendChild(p);
     if (n < todas.length - 1) h.appendChild(document.createTextNode(" "));
   });
+  requestAnimationFrame(() => requestAnimationFrame(() => h.classList.add("ativo")));
 });
 
-// Goniômetro: marcas de 10 em 10 graus
-const gonio = document.querySelector(".gonio");
-const marcas = gonio.querySelector(".gonio__marcas");
-for (let g = 0; g <= 180; g += 10) {
-  const r = (Math.PI * g) / 180;
-  const maior = g % 30 === 0;
-  const r1 = 100, r2 = maior ? 88 : 93;
-  const ln = document.createElementNS("http://www.w3.org/2000/svg", "line");
-  ln.setAttribute("x1", 120 + r1 * Math.cos(Math.PI - r));
-  ln.setAttribute("y1", 120 - r1 * Math.sin(Math.PI - r));
-  ln.setAttribute("x2", 120 + r2 * Math.cos(Math.PI - r));
-  ln.setAttribute("y2", 120 - r2 * Math.sin(Math.PI - r));
-  if (maior) ln.classList.add("maior");
-  marcas.appendChild(ln);
+// Entenda a dor: o texto que chega ao meio da tela muda a ilustração
+const ombro = document.querySelector(".ombro");
+const passos = document.querySelectorAll(".passo");
+const barras = document.querySelectorAll(".entenda__barra li");
+function irPara(n) {
+  ombro.dataset.passo = n;
+  passos.forEach((p) => p.classList.toggle("ativo", p.dataset.passo === String(n)));
+  barras.forEach((b, k) => b.classList.toggle("on", k <= n));
 }
-const braco = gonio.querySelector(".gonio__braco");
-const graus = gonio.querySelector(".gonio__graus");
-let atual = 0;
-function girar(destino) {
-  // o braço sai da direita (0°) e sobe no sentido anti-horário, como na medição do ombro
-  braco.style.transform = "rotate(" + -destino + "deg)";
-  if (calmo) { graus.textContent = destino; atual = destino; return; }
-  const ini = atual, t0 = performance.now(), dur = 1400;
-  (function passo(t) {
-    const k = Math.min((t - t0) / dur, 1);
-    const e = 1 - Math.pow(1 - k, 3);
-    graus.textContent = Math.round(ini + (destino - ini) * e);
-    if (k < 1) requestAnimationFrame(passo); else atual = destino;
-  })(t0);
+irPara(0);
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver((es) => {
+    es.forEach((e) => { if (e.isIntersecting) irPara(Number(e.target.dataset.passo)); });
+  }, { rootMargin: "-45% 0px -45% 0px" });
+  passos.forEach((p) => io.observe(p));
 }
 
-// Carrossel: foto, texto e ângulo mudam juntos
-const fotos = document.querySelectorAll(".hero__fotos img");
-const slides = document.querySelectorAll(".slide");
-const pontos = document.querySelectorAll(".pontos button");
-const angulos = [60, 120, 170];
-let idx = 0, timer;
-function mostrar(n) {
-  idx = (n + slides.length) % slides.length;
-  fotos.forEach((f, k) => f.classList.toggle("ativo", k === idx));
-  slides.forEach((s, k) => s.classList.toggle("ativo", k === idx));
-  pontos.forEach((p, k) => p.setAttribute("aria-selected", String(k === idx)));
-  girar(angulos[idx]);
-}
-function auto() {
-  clearInterval(timer);
-  if (!calmo) timer = setInterval(() => mostrar(idx + 1), 6500);
-}
-pontos.forEach((p, k) => p.addEventListener("click", () => { mostrar(k); auto(); }));
-const hero = document.querySelector(".hero");
-hero.addEventListener("mouseenter", () => clearInterval(timer));
-hero.addEventListener("mouseleave", auto);
-
-requestAnimationFrame(() => {
-  gonio.classList.add("pronto");
-  setTimeout(() => mostrar(0), calmo ? 0 : 500);
-  auto();
+// Onde dói?
+const DORES = {
+  lateral: ["Dor na lateral do ombro", "Costuma vir do manguito rotador ou da bursa: tendinite, bursite ou síndrome do impacto. Piora ao levantar o braço e ao deitar sobre o lado."],
+  frente: ["Dor na frente do ombro", "Pode estar ligada ao tendão do bíceps, ao manguito rotador ou à articulação entre a clavícula e o acrômio, comum em quem pega peso."],
+  instavel: ["Ombro que sai do lugar", "É a instabilidade do ombro, geralmente depois de uma primeira luxação. Pode voltar a acontecer em movimentos simples e merece avaliação."],
+  fora: ["Cotovelo, lado de fora", "É o lugar típico da epicondilite lateral, o \"cotovelo de tenista\". Dói ao segurar objetos, girar uma chave ou carregar sacolas."],
+  dentro: ["Cotovelo, lado de dentro", "Pode ser epicondilite medial ou compressão do nervo ulnar, que causa formigamento no anelar e no dedo mínimo."],
+};
+const painel = document.querySelector(".doi__painel");
+const pontos = document.querySelectorAll(".ponto");
+pontos.forEach((b) => {
+  b.setAttribute("aria-pressed", "false");
+  b.addEventListener("click", () => {
+    const [titulo, texto] = DORES[b.dataset.doi];
+    pontos.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    painel.querySelector("[data-doi-titulo]").textContent = titulo;
+    painel.querySelector("[data-doi-texto]").textContent = texto + " Só a consulta confirma o diagnóstico.";
+    const cta = painel.querySelector("[data-wa-doi]");
+    cta.href = linkWa("Estou com " + titulo.toLowerCase() + " e gostaria de agendar uma avaliação.");
+    cta.target = "_blank";
+    cta.hidden = false;
+    painel.classList.remove("troca"); void painel.offsetWidth; painel.classList.add("troca");
+  });
 });
 
 // Revelação ao rolar
@@ -120,7 +96,7 @@ const alvos = document.querySelectorAll("[data-revela]");
 if ("IntersectionObserver" in window && !calmo) {
   const io = new IntersectionObserver((es) => {
     es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("visivel"); io.unobserve(e.target); } });
-  }, { threshold: 0.15 });
+  }, { threshold: 0.12 });
   alvos.forEach((el) => io.observe(el));
 } else {
   alvos.forEach((el) => el.classList.add("visivel"));

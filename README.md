@@ -41,7 +41,7 @@ Padrão visual: como as versões 2 do João e Maria e da Malu Store (fotos do Pe
 
 | Demo | Segmento (modelo) | Criada | Pendências |
 |---|---|---|---|
-| `demo-dr-gustavo-lobo/` | Clínica médica / consultório | 05/12/2026 | Confirmar com o médico: "membro da SBOT e da SBRATE" e "mais de dez anos em Catalão" (vêm da bio do Instagram), lista de condições tratadas, convênios (Doctoralia) e se também atende na R. Dr. Pedro Ludovico, 526. Fotos do Pexels carregadas direto de images.pexels.com (a rede de trabalho não deixou baixar). Registro obrigatório do CFM (nome, MÉDICO, CRM, especialidade e RQE) no topo e no rodapé. |
+| `demo-dr-gustavo-lobo/` | Ortopedia / ombro (v2) | 05/12/2026 | v2: prótese reversa em 3D (three.js embutido em `protese.js`, fonte em `fonte/protese.src.js`; gerar com `npx esbuild fonte/protese.src.js --bundle --minify --format=esm --outfile=protese.js` após `npm i three esbuild`), seção "Entenda a dor" com ilustração que muda ao rolar, mapa "Onde dói?". **Confirmar:** consultório na R. Dr. Pedro Ludovico, 526 (endereço que aparece no Maps), se ele faz artroscopia e prótese, SBOT/SBRATE, "mais de dez anos em Catalão", convênios. **Fotos do médico** (sessão de fotos do perfil no Google) ainda não entraram: o cartão "GL" em "Sobre" é o lugar delas. |
 
 ## SEO e publicação em produção (SamoriaProd)
 Cada pasta já traz `404.html`, `robots.txt`, `sitemap.xml`, canonical, Open Graph e dados estruturados (JSON-LD). Aqui tudo aponta para o endereço do GitHub Pages.
