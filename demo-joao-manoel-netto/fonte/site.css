@@ -1,0 +1,82 @@
+/* ===== João Manoel Netto · conceito "plantão": a madrugada azul-marinho e a luz âmbar de quem está de prontidão ===== */
+:root{
+  --noite:#0f1c2e; --noite2:#16263c; --claro:#eef2f6; --tinta:#0f1c2e; --suave:#4c5d70; --aco:#8fa3b8; --ambar:#f2b134; --ambar-esc:#8a5a00;
+  --fundo:#eef2f6; --acento:#f2b134; --hist-fundo:#0f1c2e; --linha:rgba(15,28,46,.14);
+  --titulo:"Barlow Condensed","Arial Narrow",sans-serif; --corpo:"Source Sans 3",system-ui,sans-serif; --larg:1180px; --menu-fundo:#0f1c2e; --foco:#f2b134; --raio-btn:6px;
+}
+h1,h2,h3{font-weight:700;letter-spacing:-.005em}
+.topo{background:rgba(15,28,46,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.marca{color:var(--ambar)}
+.marca strong{color:#fff;font-size:1.25rem}
+.marca small{color:var(--aco);opacity:1}
+.menu{--linha:rgba(255,255,255,.12)}
+.btn--vidro{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.35);color:#fff}
+.btn--vidro:hover{background:rgba(255,255,255,.14)}
+.btn--grande{font-size:1.15rem;padding:18px 34px}
+/* abertura */
+.hero{background:radial-gradient(1100px 600px at 85% 30%,#1f3554 0%,transparent 60%),var(--noite);color:#dfe7ef;overflow:hidden}
+.hero__in{max-width:var(--larg);margin:0 auto;padding:clamp(40px,6vw,84px) 20px clamp(56px,7vw,96px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,64px);align-items:center}
+.hero__selo{display:flex;align-items:center;gap:10px;color:var(--ambar);font-weight:700;margin:0 0 18px}
+.ao-vivo{width:10px;height:10px;border-radius:50%;background:var(--ambar);box-shadow:0 0 0 0 rgba(242,177,52,.6);animation:pulso 2s infinite}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(242,177,52,.6)}70%{box-shadow:0 0 0 12px rgba(242,177,52,0)}100%{box-shadow:0 0 0 0 rgba(242,177,52,0)}}
+.hero__nome{font-size:clamp(3.4rem,9vw,7.4rem);color:#fff;line-height:.9}
+.hero__sub{font-size:clamp(1.08rem,1.5vw,1.25rem);color:#b9c6d4;max-width:32em;margin:24px 0 0}
+.hero__acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.agora{margin:28px 0 0;color:var(--aco);font-size:.98rem}
+.agora strong{color:#fff;font-family:var(--titulo);font-size:1.3rem;font-variant-numeric:tabular-nums}
+.hero__foto{aspect-ratio:1/1;border-radius:14px;box-shadow:0 40px 80px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08);background:#24364f}
+.hero__foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(15,28,46,.55));pointer-events:none}
+.chip{left:16px;bottom:16px;background:rgba(15,28,46,.72);color:#fff;z-index:2;border:1px solid rgba(255,255,255,.14)}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--ambar)}
+/* história */
+.hist{background:var(--hist-fundo);color:#c9d4df;padding:clamp(70px,9vw,110px) 0 0;--barra-off:rgba(255,255,255,.16);border-top:1px solid rgba(255,255,255,.06)}
+.hist__cab{padding-bottom:24px}
+.hist h2{color:#fff;font-size:clamp(2.4rem,5vw,4rem)}
+.hist__cab p{color:#9fb0c2;font-size:1.1rem;margin:12px 0 0}
+.passo h3{color:#fff;font-size:clamp(1.8rem,3.2vw,2.6rem)}
+.doc:not(.gsap) .marca-data{opacity:0}
+.doc:not(.gsap)[data-passo="1"] .marca-data{opacity:.55}
+.doc:not(.gsap)[data-passo="2"] .circulo{stroke-dashoffset:0}
+.doc:not(.gsap)[data-passo="3"] .carimbo,.doc:not(.gsap)[data-passo="4"] .carimbo{opacity:1}
+.doc:not(.gsap)[data-passo="4"] .assinatura{stroke-dashoffset:0;opacity:1}
+.doc:not(.gsap)[data-passo="4"] .visto{opacity:1}
+.hist__fim{padding:10px 20px clamp(70px,9vw,110px)}
+.aviso{max-width:780px;margin:0;padding:16px 20px;border-left:3px solid var(--ambar);background:rgba(255,255,255,.04);color:#b9c6d4;border-radius:0 8px 8px 0}
+/* comparativo */
+.condicao{padding:clamp(70px,9vw,120px) 0;background:var(--claro)}
+.condicao h2{font-size:clamp(2.3rem,4.6vw,3.6rem)}
+.seletor{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;margin-top:28px;background:#dfe6ee;border-radius:999px;padding:5px}
+.aba{position:relative;z-index:1;font:700 1.05rem var(--corpo);padding:12px 26px;border:0;background:none;color:var(--suave);cursor:pointer;border-radius:999px;min-height:48px;transition:color .3s}
+.aba[aria-selected="true"]{color:#fff}
+.seletor__fundo{position:absolute;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);border-radius:999px;background:var(--noite);transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.seletor[data-c="i"] .seletor__fundo{transform:translateX(100%)}
+.comparativo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:28px 0 0}
+.comparativo>div{background:#fff;border-radius:12px;padding:24px;border:1px solid var(--linha)}
+.comparativo dt{font-family:var(--titulo);font-size:1.5rem;font-weight:700;color:var(--tinta)}
+.comparativo dd{margin:10px 0 0;color:var(--suave);font-size:1.08rem}
+/* escritório */
+.escritorio{padding:clamp(70px,9vw,120px) 0;background:#fff}
+.escritorio h2{font-size:clamp(2.3rem,4.6vw,3.6rem)}
+.mosaico{display:grid;grid-template-columns:1.2fr .8fr 1fr;grid-template-rows:260px 260px;gap:14px;margin-top:30px}
+.mosaico figure{margin:0;border-radius:12px;overflow:hidden;background:#dfe6ee}
+.mosaico img{width:100%;height:100%;object-fit:cover}
+.m1{grid-row:span 2}.m2{grid-row:span 2}
+.enderecos{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:30px;padding:26px;border-radius:12px;background:var(--claro)}
+.enderecos h3{font-size:1.5rem}
+.enderecos p{margin:6px 0}
+.link{color:var(--ambar-esc);font-weight:700}
+.final{background:var(--noite);color:#c9d4df;padding:clamp(70px,9vw,110px) 0;text-align:center}
+.final h2{color:#fff;font-size:clamp(2.4rem,5vw,4rem)}
+.final p{margin:14px auto 28px;max-width:34em;font-size:1.1rem}
+.rodape{background:#0a1422;color:#8fa3b8}
+.rodape strong{color:#fff}
+.rodape__nota{opacity:.8;margin-top:12px!important}
+@media (max-width:860px){
+  .hero__in{grid-template-columns:minmax(0,1fr);padding-top:24px}
+  .hero__foto{order:-1}
+  .comparativo,.enderecos{grid-template-columns:minmax(0,1fr)}
+  .seletor{display:grid;width:100%}
+  .aba{padding:12px 10px}
+  .mosaico{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}
+  .m1{grid-column:span 2;grid-row:auto}.m2{grid-row:span 2}
+}
