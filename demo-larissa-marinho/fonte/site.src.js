@@ -43,7 +43,7 @@ iniciar({
     gsap.set(q(".gel"), { opacity: 0 });
     gsap.set(q(".gel rect"), { scaleY: 0, svgOrigin: "200 40" });
     lentes.forEach((l) => { l.removeAttribute("transform"); gsap.set(l, { svgOrigin: l.dataset.cx + " " + l.dataset.cy, scale: 0.8, y: 213, opacity: 0 }); });
-    gsap.set(q(".novo"), { opacity: 0 });
+    gsap.set(qa(".lente .esmalte"), { opacity: 0 }); gsap.set(qa(".lente .casca"), { opacity: 1 });
     gsap.set([q(".antigo"), q(".defeitos")], { opacity: 1 });
     gsap.set(q(".brilho"), { opacity: 0, x: 0 });
     gsap.set(q(".faiscas"), { opacity: 0 });
@@ -60,11 +60,12 @@ iniciar({
     tl.to(q(".gel"), { opacity: 0, duration: 0.5 }, "+=0.25")
       .to(lentes, { opacity: 1, y: 183, stagger: 0.12, ease: "power3.out" }, "<0.1");
     troca(2, 3, "<0.2"); tl.addLabel("p3");
-    tl.to(lentes, { y: 0, scale: 1, stagger: 0.1, duration: 1.1, ease: "power3.inOut" }, "+=0.25")
-      .to(lentes, { opacity: 0, duration: 0.35, stagger: 0.1 }, ">-0.45")
-      .to([q(".antigo"), q(".defeitos")], { opacity: 0, duration: 0.5 }, "<")
-      .to(q(".novo"), { opacity: 1, duration: 0.5 }, "<")
-      .to(q(".brilho"), { opacity: 1, duration: 0.2 }, ">-0.1")
+    tl.to(lentes, { y: 0, scale: 1, stagger: 0.12, duration: 1.1, ease: "power3.inOut" }, "+=0.25")
+      .to(qa(".lente .reflexo"), { opacity: 0, duration: 0.3 }, "<")
+      .to(qa(".lente .esmalte"), { opacity: 1, duration: 0.35, stagger: 0.12 }, "<0.75")
+      .to(qa(".lente .casca"), { opacity: 0, duration: 0.35, stagger: 0.12 }, "<")
+      .set([q(".antigo"), q(".defeitos")], { opacity: 0 })
+      .to(q(".brilho"), { opacity: 1, duration: 0.2 }, ">0.1")
       .to(q(".brilho"), { x: 460, duration: 1.1, ease: "power1.inOut" }, "<")
       .to(q(".faiscas"), { opacity: 1, duration: 0.2 }, "<0.4")
       .to(qa(".faiscas path"), { scale: 1, stagger: 0.15, ease: "back.out(2)", duration: 0.5 }, "<");

@@ -54,7 +54,9 @@
 .dente:not(.gsap) .lente{opacity:0}
 .dente:not(.gsap)[data-passo="3"] .lente{opacity:1}
 .dente:not(.gsap)[data-passo="4"] :is(.antigo,.defeitos){opacity:0}
-.dente:not(.gsap)[data-passo="4"] :is(.novo,.faiscas){opacity:1}
+.dente:not(.gsap)[data-passo="4"] .lente{opacity:1;transform:none}
+.dente:not(.gsap)[data-passo="4"] .lente .esmalte,.dente:not(.gsap)[data-passo="4"] .faiscas{opacity:1}
+.dente:not(.gsap)[data-passo="4"] .lente :is(.casca,.reflexo){opacity:0}
 .hist__fim{padding:10px 20px clamp(70px,9vw,110px)}
 .aviso{max-width:760px;margin:0;padding:16px 20px;border-left:3px solid var(--acento);background:rgba(255,255,255,.05);color:#d9c9b8;border-radius:0 12px 12px 0}
 /* o que você procura */

@@ -83,7 +83,7 @@
       </div>
     </section>
 
-    <section class="hist" id="lentes" aria-labelledby="lentes-t">
+    <section class="hist hist--palco" id="lentes" aria-labelledby="lentes-t">
       <div class="larg hist__cab">
         <h2 id="lentes-t" data-reveal>Como funcionam as lentes em resina</h2>
         <p data-reveal>Role a página e veja como dentes com manchas, espaços ou pontas lascadas ganham forma e brilho de novo.</p>
@@ -95,6 +95,8 @@
             <defs>
               <linearGradient id="g-dente" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cfc8be"/><stop offset=".18" stop-color="#ece8e1"/><stop offset=".5" stop-color="#f8f6f2"/><stop offset=".82" stop-color="#ebe6de"/><stop offset="1" stop-color="#cbc3b8"/></linearGradient>
               <linearGradient id="g-vert" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7d3ad" stop-opacity=".75"/><stop offset=".4" stop-color="#efe6d6" stop-opacity="0"/><stop offset=".8" stop-color="#d7e1ea" stop-opacity=".15"/><stop offset="1" stop-color="#aebfcf" stop-opacity=".6"/></linearGradient>
+              <linearGradient id="g-novo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dedbd6"/><stop offset=".2" stop-color="#f4f3f0"/><stop offset=".5" stop-color="#fdfcfa"/><stop offset=".8" stop-color="#f3f1ee"/><stop offset="1" stop-color="#dad6d0"/></linearGradient>
+              <linearGradient id="g-vert-novo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe5d3" stop-opacity=".55"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset=".85" stop-color="#e3ebf2" stop-opacity=".25"/><stop offset="1" stop-color="#c3d3e1" stop-opacity=".6"/></linearGradient>
               <radialGradient id="g-casca" cx=".5" cy=".55" r=".65"><stop offset="0" stop-color="#c3c8cd" stop-opacity=".85"/><stop offset=".65" stop-color="#e8ebee" stop-opacity=".9"/><stop offset="1" stop-color="#fbfcfd" stop-opacity=".97"/></radialGradient>
               <linearGradient id="g-gengiva" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9727f"/><stop offset=".7" stop-color="#ee9ea2"/><stop offset="1" stop-color="#f4b2b0"/></linearGradient>
               <linearGradient id="g-brilho" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
@@ -119,37 +121,43 @@
             </g>
             <path class="defeitos" d="M196 112 L204 112 L204 214 L196 214 Z M204 182 L204 218 L238 218 L228 206 L216 198 Z" fill="#120d0d"/>
             <path class="dente__base" d="M0 0" fill="none"/>
-            <g class="novo" opacity="0" clip-path="url(#c-dentes)"><rect x="0" y="40" width="400" height="180" fill="#fbfaf8" opacity=".35"/></g>
-            <g class="luzes" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55" filter="url(#f-luz)" clip-path="url(#c-dentes)"><path d="M35.5 112 Q32.1 144.0 39.0 170" /><path d="M61.3 122 Q64.8 134.0 59.6 156" /><path d="M129.0 100 Q124.8 147.0 133.1 188" /><path d="M159.9 110 Q164.0 137.0 157.8 174" /><path d="M234.0 100 Q229.8 147.0 238.1 188" /><path d="M264.9 110 Q269.0 137.0 262.8 174" /><path d="M333.5 112 Q330.1 144.0 337.0 170" /><path d="M359.3 122 Q362.8 134.0 357.6 156" /></g>
+            
             <g class="gel" opacity="0" clip-path="url(#c-dentes)"><rect x="0" y="40" width="400" height="180" fill="#8cc4ec"/></g>
             <g class="lentes">
               <g class="lente" data-cx="51.0" data-cy="124.0" transform="translate(0 183) translate(51.0 124.0) scale(.8) translate(-51.0 -124.0)">
-                <ellipse cx="51.0" cy="212" rx="36.1" ry="6" fill="#fff" opacity=".08"/>
-                <path d="M25.2 70.0 C40.7 49.8 71.6 49.8 86.3 77.6 C94.0 114.1 94.9 160.7 93.6 187.2 Q93.1 196.0 85.4 196.6 C61.3 199.1 35.5 198.5 20.0 194.1 Q8.0 183.4 9.7 153.2 C8.0 126.7 9.7 88.9 25.2 70.0 Z" fill="url(#g-casca)" stroke="#fff" stroke-opacity=".6"/>
+                <ellipse class="reflexo" cx="51.0" cy="212" rx="36.1" ry="6" fill="#fff" opacity=".08"/>
+                <g class="casca"><path d="M25.2 70.0 C40.7 49.8 71.6 49.8 86.3 77.6 C94.0 114.1 94.9 160.7 93.6 187.2 Q93.1 196.0 85.4 196.6 C61.3 199.1 35.5 198.5 20.0 194.1 Q8.0 183.4 9.7 153.2 C8.0 126.7 9.7 88.9 25.2 70.0 Z" fill="url(#g-casca)" stroke="#fff" stroke-opacity=".6"/>
                 <ellipse cx="51.0" cy="130.0" rx="17.2" ry="43.2" fill="#8a9299" opacity=".28" filter="url(#f-borra)"/>
-                <path d="M42.4 92 Q39.8 124.0 44.1 166 M56.2 98 Q59.6 124.0 55.3 160" stroke="#9aa2a9" stroke-width="3" fill="none" opacity=".35" filter="url(#f-luz)"/>
+                <path d="M42.4 92 Q39.8 124.0 44.1 166 M56.2 98 Q59.6 124.0 55.3 160" stroke="#9aa2a9" stroke-width="3" fill="none" opacity=".35" filter="url(#f-luz)"/></g>
+                <g class="esmalte" opacity="0"><path d="M20.0 52.0 C40.7 41.9 71.6 41.9 88.6 60.6 C94.0 102.4 94.9 155.7 93.6 185.9 Q93.1 196.0 85.4 196.7 C61.3 199.6 35.5 198.9 20.0 193.8 Q8.0 181.6 9.7 147.0 C8.0 116.8 9.7 73.6 20.0 52.0 Z" fill="url(#g-novo)" stroke="#b9b2a8" stroke-width="1.2"/><path d="M20.0 52.0 C40.7 41.9 71.6 41.9 88.6 60.6 C94.0 102.4 94.9 155.7 93.6 185.9 Q93.1 196.0 85.4 196.7 C61.3 199.6 35.5 198.9 20.0 193.8 Q8.0 181.6 9.7 147.0 C8.0 116.8 9.7 73.6 20.0 52.0 Z" fill="url(#g-vert-novo)"/><path d="M21.8 193 Q51.0 199 80.2 193" stroke="#fff" stroke-width="2.5" fill="none" opacity=".7"/></g>
               </g>
               <g class="lente" data-cx="147.5" data-cy="127.0" transform="translate(0 183) translate(147.5 127.0) scale(.8) translate(-147.5 -127.0)">
-                <ellipse cx="147.5" cy="230" rx="43.3" ry="6" fill="#fff" opacity=".08"/>
-                <path d="M116.6 58.0 C135.1 33.0 172.2 33.0 189.7 67.4 C199.0 112.6 200.0 170.3 198.5 203.1 Q198.0 214.0 188.7 214.8 C159.9 217.9 129.0 217.1 110.4 211.7 Q97.0 206.2 97.5 179.7 C96.0 128.2 98.1 81.4 116.6 58.0 Z" fill="url(#g-casca)" stroke="#fff" stroke-opacity=".6"/>
+                <ellipse class="reflexo" cx="147.5" cy="230" rx="43.3" ry="6" fill="#fff" opacity=".08"/>
+                <g class="casca"><path d="M116.6 58.0 C135.1 33.0 172.2 33.0 189.7 67.4 C199.0 112.6 200.0 170.3 198.5 203.1 Q198.0 214.0 188.7 214.8 C159.9 217.9 129.0 217.1 110.4 211.7 Q97.0 206.2 97.5 179.7 C96.0 128.2 98.1 81.4 116.6 58.0 Z" fill="url(#g-casca)" stroke="#fff" stroke-opacity=".6"/>
                 <ellipse cx="147.5" cy="133.0" rx="20.6" ry="52.2" fill="#8a9299" opacity=".28" filter="url(#f-borra)"/>
-                <path d="M137.2 80 Q134.1 127.0 139.3 184 M153.7 86 Q157.8 127.0 152.7 178" stroke="#9aa2a9" stroke-width="3" fill="none" opacity=".35" filter="url(#f-luz)"/>
+                <path d="M137.2 80 Q134.1 127.0 139.3 184 M153.7 86 Q157.8 127.0 152.7 178" stroke="#9aa2a9" stroke-width="3" fill="none" opacity=".35" filter="url(#f-luz)"/></g>
+                <g class="esmalte" opacity="0"><path d="M110.4 40.0 C135.1 27.8 172.2 27.8 192.5 50.4 C199.0 100.9 200.0 165.3 198.5 201.8 Q198.0 214.0 188.7 214.9 C159.9 218.3 129.0 217.5 110.4 211.4 Q97.0 205.3 97.5 175.7 C96.0 118.3 98.1 66.1 110.4 40.0 Z" fill="url(#g-novo)" stroke="#b9b2a8" stroke-width="1.2"/><path d="M110.4 40.0 C135.1 27.8 172.2 27.8 192.5 50.4 C199.0 100.9 200.0 165.3 198.5 201.8 Q198.0 214.0 188.7 214.9 C159.9 218.3 129.0 217.5 110.4 211.4 Q97.0 205.3 97.5 175.7 C96.0 118.3 98.1 66.1 110.4 40.0 Z" fill="url(#g-vert-novo)"/><path d="M112.5 211 Q147.5 217 182.5 211" stroke="#fff" stroke-width="2.5" fill="none" opacity=".7"/></g>
               </g>
               <g class="lente" data-cx="252.5" data-cy="127.0" transform="translate(0 183) translate(252.5 127.0) scale(.8) translate(-252.5 -127.0)">
-                <ellipse cx="252.5" cy="230" rx="43.3" ry="6" fill="#fff" opacity=".08"/>
-                <path d="M283.4 58.0 C264.9 33.0 227.8 33.0 210.3 67.4 C201.0 112.6 200.0 170.3 201.5 203.1 Q202.0 214.0 211.3 214.8 C240.1 217.9 271.0 217.1 289.6 211.7 Q303.0 206.2 302.5 179.7 C304.0 128.2 301.9 81.4 283.4 58.0 Z" fill="url(#g-casca)" stroke="#fff" stroke-opacity=".6"/>
+                <ellipse class="reflexo" cx="252.5" cy="230" rx="43.3" ry="6" fill="#fff" opacity=".08"/>
+                <g class="casca"><path d="M283.4 58.0 C264.9 33.0 227.8 33.0 210.3 67.4 C201.0 112.6 200.0 170.3 201.5 203.1 Q202.0 214.0 211.3 214.8 C240.1 217.9 271.0 217.1 289.6 211.7 Q303.0 206.2 302.5 179.7 C304.0 128.2 301.9 81.4 283.4 58.0 Z" fill="url(#g-casca)" stroke="#fff" stroke-opacity=".6"/>
                 <ellipse cx="252.5" cy="133.0" rx="20.6" ry="52.2" fill="#8a9299" opacity=".28" filter="url(#f-borra)"/>
-                <path d="M242.2 80 Q239.1 127.0 244.3 184 M258.7 86 Q262.8 127.0 257.6 178" stroke="#9aa2a9" stroke-width="3" fill="none" opacity=".35" filter="url(#f-luz)"/>
+                <path d="M242.2 80 Q239.1 127.0 244.3 184 M258.7 86 Q262.8 127.0 257.6 178" stroke="#9aa2a9" stroke-width="3" fill="none" opacity=".35" filter="url(#f-luz)"/></g>
+                <g class="esmalte" opacity="0"><path d="M289.6 40.0 C264.9 27.8 227.8 27.8 207.5 50.4 C201.0 100.9 200.0 165.3 201.5 201.8 Q202.0 214.0 211.3 214.9 C240.1 218.3 271.0 217.5 289.6 211.4 Q303.0 205.3 302.5 175.7 C304.0 118.3 301.9 66.1 289.6 40.0 Z" fill="url(#g-novo)" stroke="#b9b2a8" stroke-width="1.2"/><path d="M289.6 40.0 C264.9 27.8 227.8 27.8 207.5 50.4 C201.0 100.9 200.0 165.3 201.5 201.8 Q202.0 214.0 211.3 214.9 C240.1 218.3 271.0 217.5 289.6 211.4 Q303.0 205.3 302.5 175.7 C304.0 118.3 301.9 66.1 289.6 40.0 Z" fill="url(#g-vert-novo)"/><path d="M217.5 211 Q252.5 217 287.5 211" stroke="#fff" stroke-width="2.5" fill="none" opacity=".7"/></g>
               </g>
               <g class="lente" data-cx="349.0" data-cy="124.0" transform="translate(0 183) translate(349.0 124.0) scale(.8) translate(-349.0 -124.0)">
-                <ellipse cx="349.0" cy="212" rx="36.1" ry="6" fill="#fff" opacity=".08"/>
-                <path d="M374.8 70.0 C359.3 49.8 328.4 49.8 313.7 77.6 C306.0 114.1 305.1 160.7 306.4 187.2 Q306.9 196.0 314.6 196.6 C338.7 199.1 364.5 198.5 380.0 194.1 Q392.0 183.4 390.3 153.2 C392.0 126.7 390.3 88.9 374.8 70.0 Z" fill="url(#g-casca)" stroke="#fff" stroke-opacity=".6"/>
+                <ellipse class="reflexo" cx="349.0" cy="212" rx="36.1" ry="6" fill="#fff" opacity=".08"/>
+                <g class="casca"><path d="M374.8 70.0 C359.3 49.8 328.4 49.8 313.7 77.6 C306.0 114.1 305.1 160.7 306.4 187.2 Q306.9 196.0 314.6 196.6 C338.7 199.1 364.5 198.5 380.0 194.1 Q392.0 183.4 390.3 153.2 C392.0 126.7 390.3 88.9 374.8 70.0 Z" fill="url(#g-casca)" stroke="#fff" stroke-opacity=".6"/>
                 <ellipse cx="349.0" cy="130.0" rx="17.2" ry="43.2" fill="#8a9299" opacity=".28" filter="url(#f-borra)"/>
-                <path d="M340.4 92 Q337.8 124.0 342.1 166 M354.2 98 Q357.6 124.0 353.3 160" stroke="#9aa2a9" stroke-width="3" fill="none" opacity=".35" filter="url(#f-luz)"/>
+                <path d="M340.4 92 Q337.8 124.0 342.1 166 M354.2 98 Q357.6 124.0 353.3 160" stroke="#9aa2a9" stroke-width="3" fill="none" opacity=".35" filter="url(#f-luz)"/></g>
+                <g class="esmalte" opacity="0"><path d="M380.0 52.0 C359.3 41.9 328.4 41.9 311.4 60.6 C306.0 102.4 305.1 155.7 306.4 185.9 Q306.9 196.0 314.6 196.7 C338.7 199.6 364.5 198.9 380.0 193.8 Q392.0 181.6 390.3 147.0 C392.0 116.8 390.3 73.6 380.0 52.0 Z" fill="url(#g-novo)" stroke="#b9b2a8" stroke-width="1.2"/><path d="M380.0 52.0 C359.3 41.9 328.4 41.9 311.4 60.6 C306.0 102.4 305.1 155.7 306.4 185.9 Q306.9 196.0 314.6 196.7 C338.7 199.6 364.5 198.9 380.0 193.8 Q392.0 181.6 390.3 147.0 C392.0 116.8 390.3 73.6 380.0 52.0 Z" fill="url(#g-vert-novo)"/><path d="M319.8 193 Q349.0 199 378.2 193" stroke="#fff" stroke-width="2.5" fill="none" opacity=".7"/></g>
               </g>
             </g>
+            <g class="luzes" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55" filter="url(#f-luz)" clip-path="url(#c-dentes)"><path d="M35.5 112 Q32.1 144.0 39.0 170" /><path d="M61.3 122 Q64.8 134.0 59.6 156" /><path d="M129.0 100 Q124.8 147.0 133.1 188" /><path d="M159.9 110 Q164.0 137.0 157.8 174" /><path d="M234.0 100 Q229.8 147.0 238.1 188" /><path d="M264.9 110 Q269.0 137.0 262.8 174" /><path d="M333.5 112 Q330.1 144.0 337.0 170" /><path d="M359.3 122 Q362.8 134.0 357.6 156" /></g>
             <g clip-path="url(#c-dentes)"><rect class="brilho" x="-60" y="30" width="60" height="220" fill="url(#g-brilho)" transform="skewX(-14)" opacity="0"/></g>
             <path class="gengiva" d="M0 0 H400 V130 Q396 96 380 88 Q352 74 326 88 Q314 98 305 118 Q296 88 282 76 Q254 60 224 72 Q208 84 200 124 Q192 84 176 72 Q146 60 118 76 Q104 88 95 118 Q86 98 74 88 Q48 74 20 88 Q4 96 0 130 Z" fill="url(#g-gengiva)"/>
+            <path d="M0 0 H400 V34 Q350 46 300 36 Q250 26 200 38 Q150 26 100 36 Q50 46 0 34 Z" fill="#b8505f" opacity=".55" filter="url(#f-luz)"/>
+            <path d="M0 130 Q4 96 20 88 Q48 74 74 88 Q86 98 95 118 Q104 88 118 76 Q146 60 176 72 Q192 84 200 124 Q208 84 224 72 Q254 60 282 76 Q296 88 305 118 Q314 98 326 88 Q352 74 380 88 Q396 96 400 130" fill="none" stroke="#f9c9c4" stroke-width="3" opacity=".8"/>
             <g fill="#fff" opacity=".22" filter="url(#f-luz)"><ellipse cx="150" cy="26" rx="40" ry="6"/><ellipse cx="262" cy="30" rx="34" ry="5"/><ellipse cx="50" cy="40" rx="20" ry="4"/></g>
             <g class="grade" opacity="0" stroke="#e7c77f" stroke-width="1.4" fill="none">
               <path d="M200 20 V240" stroke-dasharray="5 6"/><path d="M14 196 Q200 236 386 196" stroke-dasharray="5 6"/>
@@ -164,7 +172,7 @@
               <text class="r r4" x="200" y="418" text-anchor="middle">Lentes no lugar: forma e brilho de esmalte</text>
             </g>
           </svg>
-          <div class="hist__progresso"><ol class="hist__barra" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol><div class="hist__trilho" aria-hidden="true"><i></i></div></div>
+          <div class="hist__progresso"><ol class="hist__barra" aria-hidden="true"><li>Antes</li><li>Planejamento</li><li>Preparo</li><li>Lentes</li><li>Acabamento</li></ol><div class="hist__trilho" aria-hidden="true"><i></i></div></div>
         </div>
         <div class="hist__passos">
           <article class="passo" data-passo="0"><p class="passo__n">O ponto de partida</p><h3>O que incomoda no sorriso</h3><p>Manchas que não saem com clareamento, pontas lascadas, pequenos espaços entre os dentes ou formatos diferentes entre si. Cada caso começa olhando de perto o que você quer mudar.</p></article>

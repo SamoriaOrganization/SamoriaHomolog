@@ -35,7 +35,7 @@ export function iniciar(cfg) {
   const marcar = (n) => {
     if (n === atual) return;
     atual = n;
-    passos.forEach((p) => p.classList.toggle("ativo", Number(p.dataset.passo) === n));
+    passos.forEach((p) => { const k = Number(p.dataset.passo); p.classList.toggle("ativo", k === n); p.classList.toggle("antes", k < n); });
     barras.forEach((b, k) => b.classList.toggle("on", k <= n));
     if (cfg.aoPasso) cfg.aoPasso(n);
   };
