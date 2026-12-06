@@ -163,9 +163,11 @@ p{text-wrap:pretty}
 .dente .r{opacity:0}
 .dente:not(.gsap)[data-passo="0"] .r0,.dente:not(.gsap)[data-passo="1"] .r1,.dente:not(.gsap)[data-passo="2"] .r2,.dente:not(.gsap)[data-passo="3"] .r3,.dente:not(.gsap)[data-passo="4"] .r4{opacity:1}
 .dente:not(.gsap)[data-passo="1"] .grade{opacity:1}
-.dente:not(.gsap)[data-passo="2"] .gel{opacity:.55}
-.dente:not(.gsap)[data-passo="3"] .camada,.dente:not(.gsap)[data-passo="4"] .camada{opacity:1}
-.dente:not(.gsap)[data-passo="4"] .faiscas{opacity:1}
+.dente:not(.gsap)[data-passo="2"] .gel{opacity:.4}
+.dente:not(.gsap) .lente{opacity:0}
+.dente:not(.gsap)[data-passo="3"] .lente{opacity:1}
+.dente:not(.gsap)[data-passo="4"] :is(.antigo,.defeitos){opacity:0}
+.dente:not(.gsap)[data-passo="4"] :is(.novo,.faiscas){opacity:1}
 .hist__fim{padding:10px 20px clamp(70px,9vw,110px)}
 .aviso{max-width:760px;margin:0;padding:16px 20px;border-left:3px solid var(--acento);background:rgba(255,255,255,.05);color:#d9c9b8;border-radius:0 12px 12px 0}
 /* o que você procura */
