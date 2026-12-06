@@ -39,7 +39,7 @@ iniciar({
     const r = (k) => q(".r" + k);
     gsap.set(qa(".r"), { opacity: 0 }); gsap.set(r(0), { opacity: 1 });
     gsap.set(q(".grade"), { opacity: 0 });
-    gsap.set(q(".gel"), { opacity: 0, scaleY: 0, svgOrigin: "200 80" });
+    gsap.set(q(".gel"), { opacity: 0, scaleY: 0, svgOrigin: "168 96" });
     gsap.set(qa(".camada"), { opacity: 0, y: -50 });
     gsap.set(q(".brilho"), { opacity: 0, x: 0 });
     gsap.set(q(".faiscas"), { opacity: 0 });

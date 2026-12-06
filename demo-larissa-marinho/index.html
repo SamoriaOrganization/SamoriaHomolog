@@ -91,41 +91,61 @@
       <div class="hist__in">
         <div class="hist__fig">
           <svg class="vis dente" viewBox="0 0 400 420" role="img" aria-labelledby="vis-t">
-            <title id="vis-t">Ilustração de um dente da frente recebendo lentes em resina</title>
+            <title id="vis-t">Ilustração de um sorriso em que um dos dentes da frente recebe lentes em resina</title>
             <defs>
-              <linearGradient id="g-esmalte" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset=".72" stop-color="#f3ede4"/><stop offset="1" stop-color="#dfe7ee"/></linearGradient>
-              <linearGradient id="g-base" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e2d3b8"/><stop offset=".45" stop-color="#efe3cc"/><stop offset="1" stop-color="#dccaa9"/></linearGradient>
-              <linearGradient id="g-viz" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a99d8b"/><stop offset=".5" stop-color="#c8bba6"/><stop offset="1" stop-color="#a99d8b"/></linearGradient>
-              <linearGradient id="g-gengiva" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8626a"/><stop offset="1" stop-color="#dc8f90"/></linearGradient>
+              <linearGradient id="g-ce" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e6dccb"/><stop offset=".45" stop-color="#f6f0e6"/><stop offset="1" stop-color="#e2d6c2"/></linearGradient>
+              <linearGradient id="g-la" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9ccb6"/><stop offset=".5" stop-color="#ece3d4"/><stop offset="1" stop-color="#d6c8b0"/></linearGradient>
+              <linearGradient id="g-ca" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9b99c"/><stop offset=".5" stop-color="#e2d5bf"/><stop offset="1" stop-color="#c4b395"/></linearGradient>
+              <linearGradient id="g-pm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a8977b"/><stop offset=".5" stop-color="#c9b99d"/><stop offset="1" stop-color="#a39276"/></linearGradient>
+              <linearGradient id="g-base" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dccaa6"/><stop offset=".45" stop-color="#ebdcbd"/><stop offset="1" stop-color="#d6c29c"/></linearGradient>
+              <linearGradient id="g-esmalte" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4eee4"/><stop offset=".7" stop-color="#faf6ef"/><stop offset="1" stop-color="#e4ebf1"/></linearGradient>
+              <linearGradient id="g-gengiva" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e48f93"/><stop offset="1" stop-color="#f2b3ad"/></linearGradient>
+              <linearGradient id="g-labio" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f3442"/><stop offset="1" stop-color="#b4525e"/></linearGradient>
               <linearGradient id="g-brilho" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-              <clipPath id="c-dente"><path d="M136 96 Q200 78 264 96 L282 334 Q284 358 260 362 L140 362 Q116 358 118 334 Z"/></clipPath>
+              <radialGradient id="g-boca" cx=".5" cy=".35" r=".6"><stop offset="0" stop-color="#4a2226"/><stop offset="1" stop-color="#26100f"/></radialGradient>
+              <filter id="f-borra" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4"/></filter>
+              <linearGradient id="g-incisal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe8f0" stop-opacity="0"/><stop offset="1" stop-color="#cfdde9" stop-opacity=".85"/></linearGradient>
+              <clipPath id="c-boca"><path d="M-4 168 C28 140 70 84 138 76 Q174 72 200 82 Q226 72 262 76 C330 84 372 140 404 168 L394 178 Q200 392 6 178 Z"/></clipPath>
+              <clipPath id="c-dente"><path d="M145.0 96 L191.0 96 C198.7 142.5 200.0 195.6 200.0 245.4 Q200.0 262 191.0 262 L146.2 262 Q136.0 262 136.0 238.8 C136.0 195.6 137.3 142.5 145.0 96 Z"/></clipPath>
             </defs>
-            <path class="vizinho" d="M30 108 Q72 94 110 110 L116 300 Q116 324 94 326 L52 326 Q30 322 30 300 Z" fill="url(#g-viz)"/>
-            <path class="vizinho" d="M290 110 Q328 94 370 108 L370 300 Q370 322 348 326 L306 326 Q284 324 284 300 Z" fill="url(#g-viz)"/>
-            <path class="dente__base" d="M136 96 Q200 78 264 96 L282 334 Q284 358 260 362 L140 362 Q116 358 118 334 Z" fill="url(#g-base)" stroke="#b9a382" stroke-width="1.5"/>
-            <g class="manchas" clip-path="url(#c-dente)"><ellipse cx="172" cy="214" rx="26" ry="40" fill="#c9a96d" opacity=".55"/><ellipse cx="238" cy="268" rx="20" ry="28" fill="#c09a5c" opacity=".5"/><ellipse cx="208" cy="160" rx="12" ry="16" fill="#d4b47e" opacity=".6"/></g>
-            <path class="lasca" d="M282 334 Q284 358 260 362 L226 362 L252 322 L280 304 Z" style="fill:var(--hist-fundo)"/>
-            <g class="grade" opacity="0" stroke="#e7c77f" stroke-width="1.4" fill="none">
-              <path d="M200 70 V376" stroke-dasharray="5 6"/><path d="M100 232 H300" stroke-dasharray="5 6"/>
-              <path d="M118 384 H282"/><path d="M118 378 V390 M282 378 V390"/>
-              <path d="M300 100 V362"/><path d="M294 100 H306 M294 362 H306"/>
-            </g>
-            <path class="gel" d="M136 96 Q200 78 264 96 L282 334 Q284 358 260 362 L140 362 Q116 358 118 334 Z" fill="#7fb6e8" opacity="0"/>
+            <g clip-path="url(#c-boca)">
+            <path d="M8 150 Q200 380 392 150 Q392 110 200 110 Q8 110 8 150 Z" fill="url(#g-boca)"/>
+            <path class="vizinho" d="M26.5 104 L45.5 104 C50.0 141.2 50.0 184.6 48.3 197.0 Q42.7 225.5 39.4 228 Q36.0 225.5 23.7 197.0 C22.0 184.6 22.0 141.2 26.5 104 Z" fill="url(#g-pm)" stroke="#9c8a72" stroke-width="1"/>
+            <path class="vizinho" d="M56.4 92 L83.6 92 C90.0 140.0 90.0 196.0 87.6 223.2 Q78.8 248.8 74.0 252 Q69.2 248.8 52.4 223.2 C50.0 196.0 50.0 140.0 56.4 92 Z" fill="url(#g-ca)" stroke="#9c8a72" stroke-width="1"/>
+            <path class="vizinho" d="M96.4 104 L129.6 104 C135.1 143.2 136.0 188.0 136.0 230.0 Q136.0 244 129.6 244 L97.4 244 Q90.0 244 90.0 224.4 C90.0 188.0 90.9 143.2 96.4 104 Z" fill="url(#g-la)" stroke="#9c8a72" stroke-width="1"/>
+            <path class="vizinho" d="M209.0 96 L255.0 96 C262.7 142.5 264.0 195.6 264.0 245.4 Q264.0 262 255.0 262 L210.2 262 Q200.0 262 200.0 238.8 C200.0 195.6 201.3 142.5 209.0 96 Z" fill="url(#g-ce)" stroke="#9c8a72" stroke-width="1"/>
+            <path class="vizinho" d="M270.4 104 L303.6 104 C309.1 143.2 310.0 188.0 310.0 230.0 Q310.0 244 303.6 244 L271.4 244 Q264.0 244 264.0 224.4 C264.0 188.0 264.9 143.2 270.4 104 Z" fill="url(#g-la)" stroke="#9c8a72" stroke-width="1"/>
+            <path class="vizinho" d="M316.4 92 L343.6 92 C350.0 140.0 350.0 196.0 347.6 223.2 Q330.8 248.8 326.0 252 Q321.2 248.8 312.4 223.2 C310.0 196.0 310.0 140.0 316.4 92 Z" fill="url(#g-ca)" stroke="#9c8a72" stroke-width="1"/>
+            <path class="vizinho" d="M354.5 104 L373.5 104 C378.0 141.2 378.0 184.6 376.3 197.0 Q364.0 225.5 360.6 228 Q357.3 225.5 351.7 197.0 C350.0 184.6 350.0 141.2 354.5 104 Z" fill="url(#g-pm)" stroke="#9c8a72" stroke-width="1"/>
+            <path class="dente__base" d="M145.0 96 L191.0 96 C198.7 142.5 200.0 195.6 200.0 245.4 Q200.0 262 191.0 262 L146.2 262 Q136.0 262 136.0 238.8 C136.0 195.6 137.3 142.5 145.0 96 Z" fill="url(#g-base)" stroke="#9c8a72" stroke-width="1"/>
+            <g class="manchas" clip-path="url(#c-dente)"><g filter="url(#f-borra)"><ellipse cx="158" cy="196" rx="14" ry="30" fill="#c29d5e" opacity=".5"/><ellipse cx="182" cy="236" rx="12" ry="16" fill="#b89052" opacity=".45"/><ellipse cx="170" cy="150" rx="8" ry="12" fill="#cfae74" opacity=".55"/></g></g>
+            <path class="lasca" d="M135 226 L135 263 L166 263 L158 252 L150 247 L144 236 Z" fill="#2e1517"/>
+            <path class="gel" d="M145.0 96 L191.0 96 C198.7 142.5 200.0 195.6 200.0 245.4 Q200.0 262 191.0 262 L146.2 262 Q136.0 262 136.0 238.8 C136.0 195.6 137.3 142.5 145.0 96 Z" fill="#7fb6e8" opacity="0"/>
             <g class="camadas">
-              <path class="camada c1" d="M136 96 Q200 78 264 96 L282 334 Q284 358 260 362 L140 362 Q116 358 118 334 Z" fill="#efe4d2" opacity="0"/>
-              <path class="camada c2" d="M138 100 Q200 84 262 100 L279 332 Q281 354 258 358 L142 358 Q119 354 121 332 Z" fill="url(#g-esmalte)" opacity="0"/>
-              <path class="camada c3" d="M118 318 L282 318 L282 334 Q284 358 260 362 L140 362 Q116 358 118 334 Z" fill="#d8e4ee" opacity="0"/>
+              <path class="camada c1" d="M145.0 96 L191.0 96 C198.7 142.5 200.0 195.6 200.0 245.4 Q200.0 262 191.0 262 L146.2 262 Q136.0 262 136.0 238.8 C136.0 195.6 137.3 142.5 145.0 96 Z" fill="#ece1cd" opacity="0"/>
+              <path class="camada c2" d="M146.4 99 L189.6 99 C196.8 143.8 198.0 195.0 198.0 243.0 Q198.0 259 189.6 259 L147.6 259 Q138.0 259 138.0 236.6 C138.0 195.0 139.2 143.8 146.4 99 Z" fill="url(#g-ce)" opacity="0"/>
+              <g clip-path="url(#c-dente)"><rect class="camada c3" x="130" y="226" width="76" height="40" fill="url(#g-incisal)" opacity="0"/></g>
             </g>
-            <path d="M152 140 Q146 236 158 326" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".28"/>
-            <g clip-path="url(#c-dente)"><rect class="brilho" x="-60" y="60" width="70" height="320" fill="url(#g-brilho)" transform="skewX(-14)" opacity="0"/></g>
-            <path class="gengiva" d="M0 40 H400 V128 Q388 110 368 106 Q330 100 300 122 Q292 132 284 122 Q268 94 200 92 Q132 94 116 122 Q108 132 100 122 Q70 100 32 106 Q12 110 0 128 Z" fill="url(#g-gengiva)"/>
-            <g class="faiscas" fill="#fff" opacity="0"><path d="M252 132 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/><path d="M162 296 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/></g>
+            <path d="M150 128 Q146 190 154 240" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".25"/>
+            <path d="M214 128 Q210 190 218 240" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".25"/>
+            <g clip-path="url(#c-dente)"><rect class="brilho" x="-60" y="60" width="50" height="320" fill="url(#g-brilho)" transform="skewX(-14)" opacity="0"/></g>
+            <path class="gengiva" d="M0 40 V150 L22 136 Q36.0 108 50 134 Q70.0 96 90 122 Q113.0 108 136 134 Q168.0 100 200 126 Q232.0 100 264 126 Q287.0 108 310 134 Q330.0 96 350 122 Q364.0 108 378 136 L400 150 V40 Z" fill="url(#g-gengiva)"/>
+            </g>
+            <path d="M-4 168 C30 104 110 44 168 40 Q186 38 200 48 Q214 38 232 40 C290 44 370 104 404 168 C372 140 330 84 262 76 Q226 72 200 82 Q174 72 138 76 C70 84 28 140 -4 168 Z" fill="url(#g-labio)"/>
+            <path d="M60 104 C110 70 160 62 196 66" stroke="#e8a2a6" stroke-width="3" stroke-linecap="round" fill="none" opacity=".35"/>
+            <path d="M6 178 Q200 392 394 178 Q370 300 200 336 Q30 300 6 178 Z" fill="url(#g-labio)"/>
+                        <g class="grade" opacity="0" stroke="#e7c77f" stroke-width="1.4" fill="none">
+              <path d="M200 70 V300" stroke-dasharray="5 6"/><path d="M60 262 Q200 286 340 262" stroke-dasharray="5 6"/>
+              <path d="M136 290 H200"/><path d="M136 284 V296 M200 284 V296"/>
+              <path d="M122 106 V262"/><path d="M116 106 H128 M116 262 H128"/>
+            </g>
+            <g class="faiscas" fill="#fff" opacity="0"><path d="M186 130 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/><path d="M152 222 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/></g>
             <g class="rotulos" font-family="Figtree,sans-serif" font-size="16" font-weight="700" fill="#f7ecdb">
-              <text class="r r0" x="200" y="410" text-anchor="middle">Manchas e uma ponta lascada</text>
-              <text class="r r1" x="200" y="410" text-anchor="middle">Medidas e proporções do sorriso</text>
-              <text class="r r2" x="200" y="410" text-anchor="middle">Superfície preparada para a resina</text>
-              <text class="r r3" x="200" y="410" text-anchor="middle">Camadas de cor e translucidez</text>
-              <text class="r r4" x="200" y="410" text-anchor="middle">Forma e brilho de esmalte</text>
+              <text class="r r0" x="200" y="404" text-anchor="middle">Manchas e uma ponta lascada</text>
+              <text class="r r1" x="200" y="404" text-anchor="middle">Linha média e proporções do sorriso</text>
+              <text class="r r2" x="200" y="404" text-anchor="middle">Superfície preparada para a resina</text>
+              <text class="r r3" x="200" y="404" text-anchor="middle">Camadas de cor e translucidez</text>
+              <text class="r r4" x="200" y="404" text-anchor="middle">Forma e brilho iguais aos vizinhos</text>
             </g>
           </svg>
           <div class="hist__progresso"><ol class="hist__barra" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol><div class="hist__trilho" aria-hidden="true"><i></i></div></div>
