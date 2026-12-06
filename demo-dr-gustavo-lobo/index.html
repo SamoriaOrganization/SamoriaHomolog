@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
+<script>document.documentElement.classList.replace("no-js","js");setTimeout(function(){if(!window.__motion)document.documentElement.classList.remove("js")},2500)</script>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -56,12 +57,12 @@
       <figure class="hero__foto">
         <img src="img/dr-gustavo-cirurgia.webp" alt="Dr. Gustavo Lobo Ferreira durante uma cirurgia de ombro por vídeo" width="1080" height="1718" fetchpriority="high">
         <figcaption class="chip chip--1"><i aria-hidden="true"></i>Reparo do manguito rotador por vídeo</figcaption>
-        <figcaption class="chip chip--2"><strong>4,9</strong> no Google · 423 avaliações</figcaption>
+        <figcaption class="chip chip--2"><strong>4,9</strong> no Google · <span data-conta="423">423</span> avaliações</figcaption>
       </figure>
       <div class="hero__in">
         <div class="hero__texto">
           <p class="hero__selo">Ortopedia do ombro e do cotovelo · Catalão-GO</p>
-          <h1><span class="hero__dr">Dr.</span> <span class="letras">Gustavo Lobo Ferreira</span></h1>
+          <h1><span class="hero__dr">Dr.</span> <span class="hero__nome">Gustavo Lobo Ferreira</span></h1>
           <p class="hero__sub">Cuidado completo para quem sente dor no ombro ou no cotovelo: avaliação cuidadosa, tratamento sem cirurgia sempre que possível e, quando indicada, cirurgia por vídeo ou prótese.</p>
           <div class="hero__acoes">
             <a class="btn btn--wa" data-wa="Gostaria de agendar uma consulta." href="#">Agendar pelo WhatsApp</a>
@@ -75,24 +76,29 @@
       </div>
     </section>
 
-    <!-- SOBRE -->
+    <!-- SOBRE: do exame à cirurgia -->
     <section class="secao sobre-sec" id="sobre">
       <div class="secao__in sobre">
-        <div class="sobre__foto" data-revela>
-          <span class="sobre__aneis" aria-hidden="true"><i></i><i></i><i></i></span>
-          <img src="img/dr-gustavo-jaleco.webp" alt="Dr. Gustavo Lobo Ferreira de jaleco no consultório" width="1012" height="1141" loading="lazy">
-          <p class="sobre__placa"><strong>Dr. Gustavo Lobo Ferreira</strong>Médico ortopedista e traumatologista</p>
-        </div>
         <div class="sobre__txt">
-          <h2 class="titulo" data-revela>Atenção do primeiro exame até a volta às atividades</h2>
-          <p data-revela>O Dr. Gustavo dedica sua atuação ao ombro e ao cotovelo e atende em Catalão há mais de dez anos. Em cada consulta, explica com calma o que está acontecendo, mostra os exames e discute as opções antes de qualquer decisão.</p>
-          <dl class="fatos" data-revela>
+          <h2 class="titulo" data-reveal>Quem vai cuidar do seu ombro</h2>
+          <p data-reveal>O Dr. Gustavo dedica sua atuação ao ombro e ao cotovelo e atende em Catalão há mais de dez anos. Em cada consulta, explica com calma o que está acontecendo, mostra os exames e discute as opções antes de qualquer decisão.</p>
+          <dl class="fatos" data-reveal>
             <div><dt>Especialidade</dt><dd>Ortopedia e Traumatologia</dd></div>
             <div><dt>Área de atuação</dt><dd>Ombro e cotovelo</dd></div>
             <div><dt>Sociedades</dt><dd>SBOT e SBRATE</dd></div>
             <div><dt>Cirurgias</dt><dd>Hospital São Nicolau</dd></div>
           </dl>
-          <a class="btn btn--azul" data-wa="Gostaria de agendar uma consulta." href="#" data-revela>Marcar uma consulta</a>
+          <a class="btn btn--azul" data-wa="Gostaria de agendar uma consulta." href="#" data-reveal>Marcar uma consulta</a>
+        </div>
+        <div class="telas" aria-label="Exame e cirurgia vistos nos monitores da sala de cirurgia">
+          <figure class="tela tela--rm" data-tela>
+            <img src="img/ressonancia-monitor.webp" alt="Ressonância magnética do ombro direito exibida no monitor da sala de cirurgia" width="660" height="615" loading="lazy">
+            <figcaption><b>Diagnóstico</b> A ressonância mostra o tendão por dentro</figcaption>
+          </figure>
+          <figure class="tela tela--art" data-tela>
+            <img src="img/artroscopia-monitor.webp" alt="Imagem da câmera de artroscopia durante o reparo do manguito rotador" width="720" height="915" loading="lazy">
+            <figcaption><b>Tratamento</b> O reparo do manguito, visto pela câmera</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -100,8 +106,8 @@
     <!-- ENTENDA A DOR: ilustração anatômica que muda conforme a rolagem -->
     <section class="entenda" id="entenda">
       <header class="entenda__cab">
-        <h2 class="titulo titulo--claro" data-revela>Entenda a dor no ombro</h2>
-        <p data-revela>Role a página e veja, por dentro, o que acontece em cada problema.</p>
+        <h2 class="titulo titulo--claro" data-reveal>Entenda a dor no ombro</h2>
+        <p data-reveal>Role a página e veja, por dentro, o que acontece em cada problema.</p>
       </header>
       <div class="entenda__in">
         <div class="entenda__fig">
@@ -167,11 +173,11 @@
               <text class="r r0" x="430" y="330">Deltoide</text>
               <text class="r r2" x="150" y="158">Tendão rompido</text>
               <text class="r r3" x="188" y="356">Fora do encaixe</text>
-              <text class="r r4" x="420" y="236">Cartilagem gasta</text>
+              <text class="r r4" x="394" y="236">Cartilagem gasta</text>
               <text class="r r4" x="176" y="314">Bicos de papagaio</text>
             </g>
           </svg>
-          <ol class="entenda__barra" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol>
+          <div class="entenda__progresso" aria-hidden="true"><span class="entenda__trilho"><i></i></span><ol class="entenda__barra"><li></li><li></li><li></li><li></li><li></li></ol></div>
         </div>
 
         <div class="entenda__passos">
@@ -200,7 +206,10 @@
             <h3>Artrose do ombro</h3>
             <p>A cartilagem que cobre os ossos se desgasta, o espaço da articulação diminui e aparecem os "bicos de papagaio". O resultado é dor constante, rigidez e estalos. Nos casos avançados, a prótese de ombro é uma das alternativas.</p>
           </article>
-          <aside class="alerta">
+        </div>
+      </div>
+      <div class="entenda__fim">
+        <aside class="alerta">
             <h3>Quando procurar o ortopedista</h3>
             <ul>
               <li>Dor que dura mais de duas semanas</li>
@@ -211,7 +220,6 @@
             </ul>
             <a class="btn btn--wa" data-wa="Estou com dor no ombro e gostaria de agendar uma avaliação." href="#">Quero uma avaliação</a>
           </aside>
-        </div>
       </div>
     </section>
 
@@ -219,15 +227,15 @@
     <section class="secao" id="onde-doi">
       <div class="secao__in doi">
         <div class="doi__intro">
-          <h2 class="titulo" data-revela>Onde dói?</h2>
-          <p class="intro" data-revela>Toque no ponto que mais se parece com a sua dor e veja as causas mais comuns. É só uma orientação: o diagnóstico depende da consulta.</p>
+          <h2 class="titulo" data-reveal>Onde dói?</h2>
+          <p class="intro" data-reveal>Toque no ponto que mais se parece com a sua dor e veja as causas mais comuns. É só uma orientação: o diagnóstico depende da consulta.</p>
           <div class="doi__painel" aria-live="polite">
             <h3 data-doi-titulo>Escolha um ponto na figura</h3>
             <p data-doi-texto>Os pontos pulsando ficam no ombro e no cotovelo, as regiões que o Dr. Gustavo mais atende.</p>
             <a class="btn btn--wa btn--sm" data-wa-doi href="#" hidden>Falar sobre essa dor</a>
           </div>
         </div>
-        <div class="doi__corpo" data-revela>
+        <div class="doi__corpo" data-reveal>
           <svg viewBox="0 0 400 460" aria-hidden="true" class="silhueta">
             <path d="M200 26 c26 0 44 20 44 46 c0 30-18 52-44 52 s-44-22-44-52 c0-26 18-46 44-46z"/>
             <path d="M150 128 c-38 6-70 18-84 44 c-12 22-16 60-20 104 l-14 120 c-2 14 20 18 24 4 l28-118 l10-60 l10 214 h192 l10-214 l10 60 l28 118 c4 14 26 10 24-4 l-14-120 c-4-44-8-82-20-104 c-14-26-46-38-84-44 c-10 18-30 26-50 26 s-40-8-50-26z"/>
@@ -244,17 +252,17 @@
     <!-- TRATAMENTOS -->
     <section class="secao secao--gelo" id="tratamentos">
       <div class="secao__in">
-        <h2 class="titulo" data-revela>Do tratamento sem cirurgia à prótese</h2>
-        <p class="intro" data-revela>A maioria das dores no ombro melhora sem operar. Quando a cirurgia é necessária, a escolha é explicada passo a passo, com seus riscos e benefícios.</p>
+        <h2 class="titulo" data-reveal>Do tratamento sem cirurgia à prótese</h2>
+        <p class="intro" data-reveal>A maioria das dores no ombro melhora sem operar. Quando a cirurgia é necessária, a escolha é explicada passo a passo, com seus riscos e benefícios.</p>
         <div class="trats">
-          <article class="trat" data-revela>
+          <article class="trat" data-reveal>
             <img src="https://images.pexels.com/photos/8219055/pexels-photo-8219055.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Fisioterapeuta aplicando fita no ombro de uma paciente" loading="lazy">
             <div class="trat__txt">
               <h3>Sem cirurgia</h3>
               <p>Orientação de atividades, medicamentos, fisioterapia e infiltração, quando indicada. É o primeiro caminho na maior parte das tendinites e bursites.</p>
             </div>
           </article>
-          <article class="trat trat--destaque" data-revela>
+          <article class="trat trat--destaque" data-reveal>
             <div class="trat__video" aria-hidden="true">
               <svg viewBox="0 0 300 225">
                 <defs>
@@ -278,7 +286,7 @@
               <p>Na artroscopia, uma microcâmera entra por cortes de cerca de 1 cm. Assim é possível reparar o manguito rotador e tratar a instabilidade com menos agressão aos tecidos.</p>
             </div>
           </article>
-          <article class="trat" data-revela>
+          <article class="trat" data-reveal>
             <img src="https://images.pexels.com/photos/7723513/pexels-photo-7723513.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Colagem de radiografias de ossos em tons de azul" loading="lazy">
             <div class="trat__txt">
               <h3>Prótese de ombro</h3>
@@ -300,10 +308,10 @@
           <svg class="palco__reserva" viewBox="0 0 200 300" aria-hidden="true"><path d="M100 40a40 40 0 0 1 40 40H60a40 40 0 0 1 40-40z" fill="#dfe6ec"/><rect x="58" y="86" width="84" height="22" rx="6" fill="#f3f6f8"/><path d="M70 112h60l-14 160h-32z" fill="#9aa5af"/></svg>
         </figure>
         <div class="protese__txt">
-          <h2 class="titulo titulo--claro" data-revela>Como funciona a prótese reversa de ombro</h2>
-          <p data-revela>Quando a artrose é avançada ou o manguito rotador não tem mais conserto, a prótese reversa inverte o desenho natural do ombro: a esfera passa a ficar presa na escápula e o copo fica no úmero.</p>
-          <p data-revela>Com isso, o músculo deltoide assume o trabalho de levantar o braço, e o paciente pode recuperar movimento e alívio da dor, conforme cada caso.</p>
-          <ul class="protese__lista" data-revela>
+          <h2 class="titulo titulo--claro" data-reveal>Como funciona a prótese reversa de ombro</h2>
+          <p data-reveal>Quando a artrose é avançada ou o manguito rotador não tem mais conserto, a prótese reversa inverte o desenho natural do ombro: a esfera passa a ficar presa na escápula e o copo fica no úmero.</p>
+          <p data-reveal>Com isso, o músculo deltoide assume o trabalho de levantar o braço, e o paciente pode recuperar movimento e alívio da dor, conforme cada caso.</p>
+          <ul class="protese__lista" data-reveal>
             <li><strong>Glenosfera</strong> metálica e polida, fixada na escápula com parafusos</li>
             <li><strong>Inserto</strong> de polietileno, a superfície onde a esfera desliza</li>
             <li><strong>Haste</strong> de titânio, encaixada dentro do úmero</li>
@@ -315,8 +323,8 @@
     <!-- COTOVELO -->
     <section class="secao">
       <div class="secao__in">
-        <h2 class="titulo" data-revela>Cotovelo e traumas</h2>
-        <div class="cotovelo" data-revela>
+        <h2 class="titulo" data-reveal>Cotovelo e traumas</h2>
+        <div class="cotovelo" data-reveal>
           <img src="https://images.pexels.com/photos/4085452/pexels-photo-4085452.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Profissional de saúde aplicando fita no cotovelo de um paciente" loading="lazy">
           <ul>
             <li><strong>Epicondilite</strong>, o "cotovelo de tenista", comum em quem faz força repetida com a mão</li>
@@ -331,18 +339,18 @@
     <!-- AGENDAR -->
     <section class="secao secao--gelo" id="agendar">
       <div class="secao__in">
-        <h2 class="titulo" data-revela>Como agendar</h2>
+        <h2 class="titulo" data-reveal>Como agendar</h2>
         <ol class="passos">
-          <li data-revela><h3>Chame no WhatsApp</h3><p>Toque no botão: a mensagem já vai pronta para a secretaria.</p></li>
-          <li data-revela><h3>Combine o horário</h3><p>Diga se a consulta é particular ou pelo convênio e escolha o melhor dia.</p></li>
-          <li data-revela><h3>Leve seus exames</h3><p>Radiografias, ressonâncias e laudos anteriores ajudam na avaliação.</p></li>
+          <li data-reveal><h3>Chame no WhatsApp</h3><p>Toque no botão: a mensagem já vai pronta para a secretaria.</p></li>
+          <li data-reveal><h3>Combine o horário</h3><p>Diga se a consulta é particular ou pelo convênio e escolha o melhor dia.</p></li>
+          <li data-reveal><h3>Leve seus exames</h3><p>Radiografias, ressonâncias e laudos anteriores ajudam na avaliação.</p></li>
         </ol>
-        <div class="convenios" data-revela>
+        <div class="convenios" data-reveal>
           <p>Atende particular e diversos convênios, entre eles</p>
           <ul><li>Unimed</li><li>Bradesco Saúde</li><li>SulAmérica</li><li>Amil</li><li>Golden Cross</li></ul>
           <p class="obs">Confirme o seu plano com a secretaria.</p>
         </div>
-        <a class="btn btn--wa btn--grande" data-wa="Gostaria de agendar uma consulta." href="#" data-revela>Agendar: (64) 99900-1796</a>
+        <a class="btn btn--wa btn--grande" data-wa="Gostaria de agendar uma consulta." href="#" data-reveal>Agendar: (64) 99900-1796</a>
       </div>
     </section>
 
@@ -350,21 +358,21 @@
     <section class="secao" id="local">
       <div class="secao__in local">
         <div class="local__txt">
-          <figure class="local__foto" data-revela>
+          <figure class="local__foto" data-reveal>
             <img src="img/dr-gustavo-consultorio.webp" alt="Dr. Gustavo Lobo Ferreira em sua mesa no consultório" width="1620" height="1209" loading="lazy">
           </figure>
-          <h2 class="titulo" data-revela>Consultório</h2>
-          <address data-revela>
+          <h2 class="titulo" data-reveal>Consultório</h2>
+          <address data-reveal>
             Rua Dr. Pedro Ludovico, 526<br>
             Setor Central, Catalão-GO, CEP 75701-470
           </address>
-          <p data-revela>Consultas com horário marcado. As cirurgias são feitas no Hospital São Nicolau, na Rua Nilo Margon, 63.</p>
-          <div class="local__acoes" data-revela>
+          <p data-reveal>Consultas com horário marcado. As cirurgias são feitas no Hospital São Nicolau, na Rua Nilo Margon, 63.</p>
+          <div class="local__acoes" data-reveal>
             <a class="btn btn--azul" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua+Dr.+Pedro+Ludovico,+526,+Catal%C3%A3o+-+GO" target="_blank" rel="noopener">Abrir rota</a>
             <a class="btn btn--linha" href="tel:+5564999001796">Ligar</a>
           </div>
         </div>
-        <div class="mapa" data-revela>
+        <div class="mapa" data-reveal>
           <iframe title="Mapa do consultório na Rua Dr. Pedro Ludovico, 526, Catalão" src="https://www.google.com/maps?q=Rua+Dr.+Pedro+Ludovico,+526,+Catal%C3%A3o+-+GO&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
       </div>
@@ -394,7 +402,6 @@
     </a>
   </div>
 
-  <script src="script.js"></script>
-  <script type="module" src="protese.js"></script>
+  <script src="site.js" defer></script>
 </body>
 </html>

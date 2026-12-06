@@ -55,7 +55,8 @@ h1,h2,h3{font-family:var(--titulo);line-height:1.05;margin:0;letter-spacing:-.01
 /* ===== Abertura: foto do médico ===== */
 .hero{position:relative;background:var(--noite);color:#fff;overflow:hidden;min-height:min(90vh,820px);display:flex;align-items:center}
 .hero__foto{position:absolute;inset:0 0 0 38%;margin:0}
-.hero__foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;animation:aproxima 18s ease-out both}
+.hero__foto{will-change:clip-path}
+.hero__foto img{width:100%;height:112%;object-fit:cover;object-position:50% 30%}
 .hero__foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--noite) 0%,rgba(8,26,43,.85) 18%,rgba(8,26,43,.25) 48%,rgba(8,26,43,0) 70%),linear-gradient(0deg,rgba(8,26,43,.75),rgba(8,26,43,0) 35%)}
 @keyframes aproxima{from{transform:scale(1.12)}to{transform:scale(1)}}
 .hero__in{position:relative;z-index:2;width:100%;max-width:var(--larg);margin:0 auto;padding:clamp(60px,10vh,110px) 20px}
@@ -69,11 +70,11 @@ h1,h2,h3{font-family:var(--titulo);line-height:1.05;margin:0;letter-spacing:-.01
 .hero__provas li{display:flex;flex-direction:column;border-left:2px solid var(--azul);padding-left:12px}
 .hero__provas strong{font-family:var(--titulo);font-size:1.25rem;line-height:1.2}
 .hero__provas span{color:#9fb4c6;font-size:.9rem}
-.chip{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;background:rgba(8,26,43,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:14px;padding:10px 16px;font-size:.92rem;box-shadow:0 18px 40px rgba(0,0,0,.3);opacity:0;animation:entra .9s cubic-bezier(.2,.8,.2,1) forwards,flutua 6s ease-in-out 1.6s infinite}
+.chip{position:absolute;z-index:3;font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:10px;background:rgba(8,26,43,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:14px;padding:10px 16px;font-size:.92rem;box-shadow:0 18px 40px rgba(0,0,0,.3);animation:flutua 6s ease-in-out 2.4s infinite}
 .chip strong{font-family:var(--titulo);font-size:1.3rem;color:#ffd166}
 .chip i{width:10px;height:10px;border-radius:50%;background:#2ee59d;box-shadow:0 0 0 0 rgba(46,229,157,.7);animation:vivo 1.8s infinite}
-.chip--1{right:6%;top:16%;animation-delay:1s,2s}
-.chip--2{right:6%;top:34%;animation-delay:1.4s,2.6s}
+.chip--1{right:6%;top:16%}
+.chip--2{right:6%;top:34%;animation-delay:3.4s}
 @keyframes entra{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}
 @keyframes flutua{0%,100%{translate:0 0}50%{translate:0 -8px}}
 @keyframes vivo{70%{box-shadow:0 0 0 10px rgba(46,229,157,0)}100%{box-shadow:0 0 0 0 rgba(46,229,157,0)}}
@@ -157,26 +158,26 @@ h1,h2,h3{font-family:var(--titulo);line-height:1.05;margin:0;letter-spacing:-.01
 .ombro .osteofitos path{fill:#e6eef6;stroke:#fff;stroke-width:1;opacity:0;transition:opacity .8s}
 .ombro .brilho{opacity:0;transform:translate(350px,186px);transition:transform 1s cubic-bezier(.3,.8,.3,1),opacity .6s}
 .ombro .r{font:700 15px var(--titulo);fill:#fff;opacity:0;transition:opacity .5s;paint-order:stroke;stroke:#081a2b;stroke-width:4px}
-.ombro[data-passo="0"] .r0{opacity:1}
-.ombro[data-passo="1"] .umero{transform:rotate(-24deg)}
-.ombro[data-passo="1"] .inteiro{transform:translate(4px,-6px) rotate(-8deg);transform-origin:300px 184px}
-.ombro[data-passo="1"] .bursa{fill:rgba(255,93,79,.9);transform:scale(1.3,1.9)}
-.ombro[data-passo="1"] .brilho{opacity:1;transform:translate(352px,176px)}
-.ombro[data-passo="1"] .r1{opacity:1}
-.ombro[data-passo="2"] .inteiro{opacity:0}
-.ombro[data-passo="2"] .parte-a{opacity:1;transform:translate(-8px,-1px)}
-.ombro[data-passo="2"] .parte-b{opacity:1;transform:translate(8px,3px)}
-.ombro[data-passo="2"] .brilho{opacity:1;transform:translate(356px,190px)}
-.ombro[data-passo="2"] .r2{opacity:1}
-.ombro[data-passo="3"] .umero{transform:translate(-34px,72px) rotate(10deg)}
-.ombro[data-passo="3"] .inteiro{transform:translate(-14px,30px) rotate(14deg);transform-origin:300px 184px}
-.ombro[data-passo="3"] .brilho{opacity:1;transform:translate(318px,300px)}
-.ombro[data-passo="3"] .r3{opacity:1}
-.ombro[data-passo="4"] .umero{transform:translateX(-6px)}
-.ombro[data-passo="4"] .cartilagem{stroke:#ff8b7f;stroke-dasharray:2 9}
-.ombro[data-passo="4"] .osteofitos path{opacity:1}
-.ombro[data-passo="4"] .brilho{opacity:1;transform:translate(312px,244px)}
-.ombro[data-passo="4"] .r4{opacity:1}
+.ombro:not(.gsap)[data-passo="0"] .r0{opacity:1}
+.ombro:not(.gsap)[data-passo="1"] .umero{transform:rotate(-24deg)}
+.ombro:not(.gsap)[data-passo="1"] .inteiro{transform:translate(4px,-6px) rotate(-8deg);transform-origin:300px 184px}
+.ombro:not(.gsap)[data-passo="1"] .bursa{fill:rgba(255,93,79,.9);transform:scale(1.3,1.9)}
+.ombro:not(.gsap)[data-passo="1"] .brilho{opacity:1;transform:translate(352px,176px)}
+.ombro:not(.gsap)[data-passo="1"] .r1{opacity:1}
+.ombro:not(.gsap)[data-passo="2"] .inteiro{opacity:0}
+.ombro:not(.gsap)[data-passo="2"] .parte-a{opacity:1;transform:translate(-8px,-1px)}
+.ombro:not(.gsap)[data-passo="2"] .parte-b{opacity:1;transform:translate(8px,3px)}
+.ombro:not(.gsap)[data-passo="2"] .brilho{opacity:1;transform:translate(356px,190px)}
+.ombro:not(.gsap)[data-passo="2"] .r2{opacity:1}
+.ombro:not(.gsap)[data-passo="3"] .umero{transform:translate(-34px,72px) rotate(10deg)}
+.ombro:not(.gsap)[data-passo="3"] .inteiro{transform:translate(-14px,30px) rotate(14deg);transform-origin:300px 184px}
+.ombro:not(.gsap)[data-passo="3"] .brilho{opacity:1;transform:translate(318px,300px)}
+.ombro:not(.gsap)[data-passo="3"] .r3{opacity:1}
+.ombro:not(.gsap)[data-passo="4"] .umero{transform:translateX(-6px)}
+.ombro:not(.gsap)[data-passo="4"] .cartilagem{stroke:#ff8b7f;stroke-dasharray:2 9}
+.ombro:not(.gsap)[data-passo="4"] .osteofitos path{opacity:1}
+.ombro:not(.gsap)[data-passo="4"] .brilho{opacity:1;transform:translate(312px,244px)}
+.ombro:not(.gsap)[data-passo="4"] .r4{opacity:1}
 .ombro .brilho{animation:pulso 1.6s ease-in-out infinite}
 @keyframes pulso{0%,100%{r:56px}50%{r:78px}}
 
@@ -314,10 +315,60 @@ h1,h2,h3{font-family:var(--titulo);line-height:1.05;margin:0;letter-spacing:-.01
 .wa-digitando i:nth-child(2){animation-delay:.15s}.wa-digitando i:nth-child(3){animation-delay:.3s}
 @keyframes ponto{0%,100%{transform:translateY(0);opacity:.5}50%{transform:translateY(-4px);opacity:1}}
 
-[data-revela]{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
-[data-revela].visivel{opacity:1;transform:none}
+/* Revelação: só esconde se houver JS e o usuário aceitar movimento (o GSAP traz de volta) */
+@media (prefers-reduced-motion:no-preference){.js [data-reveal]{opacity:0;transform:translateY(24px)}}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
-  [data-revela],.letras .l,.chip{opacity:1!important;transform:none!important;filter:none!important}
+  [data-reveal],.chip{opacity:1!important;transform:none!important}
 }
+
+/* ===== v4 ===== */
+:root{--ease-out:cubic-bezier(.22,1,.36,1)}
+.hero__nome{display:block}
+h1,.titulo{text-wrap:balance}
+p{text-wrap:pretty}
+
+/* Quem vai cuidar: dois monitores da sala de cirurgia */
+.sobre{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+.sobre__txt p{color:var(--suave)}
+.telas{position:relative;height:min(560px,62vw);min-height:420px}
+.tela{position:absolute;margin:0;background:#050c14;border:8px solid #0c1b2a;border-radius:16px;box-shadow:0 30px 60px rgba(8,26,43,.28),0 0 0 1px rgba(255,255,255,.04) inset;overflow:visible}
+.tela img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+.tela figcaption{position:absolute;left:14px;bottom:-22px;background:#fff;color:var(--tinta);border-radius:12px;padding:10px 14px;font-size:.9rem;line-height:1.35;box-shadow:0 14px 30px rgba(8,26,43,.16);max-width:250px}
+.tela figcaption b{display:block;font-family:var(--titulo);color:var(--azul-esc);font-size:.95rem}
+.tela--rm{left:0;top:0;width:60%;aspect-ratio:660/615;transform:rotate(-3deg)}
+.tela--art{right:0;bottom:24px;width:50%;aspect-ratio:720/915;transform:rotate(3deg)}
+.tela--art figcaption{left:auto;right:14px}
+@media (max-width:860px){.sobre{grid-template-columns:minmax(0,1fr)}.telas{height:auto;min-height:0;aspect-ratio:1/1.08;margin-top:10px}.tela figcaption{font-size:.82rem;max-width:190px}}
+
+/* Entenda a dor fixado na tela (modo com rolagem guiada) */
+.entenda__progresso{display:flex;flex-direction:column;align-items:center;gap:10px;width:100%;max-width:260px}
+.entenda__trilho{display:none;width:100%;height:3px;background:rgba(255,255,255,.14);border-radius:3px;overflow:hidden}
+.entenda__trilho i{display:block;height:100%;background:var(--azul);transform-origin:left;transform:scaleX(0)}
+.entenda__fim{max-width:var(--larg);margin:0 auto;padding:10px 20px clamp(70px,9vw,110px)}
+.entenda__fim .alerta{max-width:760px;margin:0}
+.ombro.gsap *{transition:none!important}
+.ombro.gsap .bursa{transform-box:view-box;transform-origin:0 0}
+.entenda.pin .entenda__trilho{display:block}
+.entenda.pin .entenda__in{height:calc(100vh - 70px);align-items:center}
+.entenda.pin .entenda__fig{position:relative;top:auto;padding:0}
+.entenda.pin .ombro{max-height:min(calc(100vh - 170px),620px)}
+.entenda.pin .entenda__passos{position:relative;height:100%;padding:0}
+.entenda.pin .passo,.entenda.pin .passo:first-child{position:absolute;left:0;right:0;top:50%;min-height:0;padding:0;opacity:0;transform:translateY(-42%);pointer-events:none;transition:opacity .45s ease,transform .7s var(--ease-out)}
+.entenda.pin .passo.ativo{opacity:1;transform:translateY(-50%);pointer-events:auto}
+@media (max-width:860px){
+  .entenda.pin .entenda__in{height:calc(100svh - 58px);display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;gap:6px;padding-top:6px}
+  .entenda.pin .entenda__fig{background:none;gap:8px}
+  .entenda.pin .ombro{max-height:min(40svh,330px)}
+  .entenda.pin .entenda__passos{flex:1;min-height:0}
+  .entenda.pin .passo,.entenda.pin .passo:first-child{top:4px;transform:translateY(14px)}
+  .entenda.pin .passo.ativo{transform:none}
+  .entenda.pin .passo h3{font-size:1.45rem;margin-bottom:8px}
+  .entenda.pin .passo p{font-size:1rem;line-height:1.55}
+}
+
+/* Microinterações dos cartões */
+.trat{transition:transform .25s var(--ease-out),box-shadow .25s var(--ease-out)}
+.trat:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(8,26,43,.12)}
+@media (min-width:901px){.trat--destaque:hover{transform:translateY(-18px)}}
