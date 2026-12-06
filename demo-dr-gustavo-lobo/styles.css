@@ -123,19 +123,19 @@ h1,h2,h3{font-family:var(--titulo);line-height:1.05;margin:0;letter-spacing:-.01
 .entenda__cab p{color:#9fb4c6;font-size:1.1rem;margin:12px 0 0}
 .entenda__in{max-width:var(--larg);margin:0 auto;padding:0 20px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:start}
 .entenda__fig{position:sticky;top:84px;display:flex;flex-direction:column;align-items:center;gap:16px;padding:10px 0 24px}
-.ombro{width:100%;max-height:calc(100vh - 150px)}
+.ombro{width:100%;max-height:min(calc(100vh - 150px),640px)}
 .entenda__barra{list-style:none;display:flex;gap:8px;padding:0;margin:0}
 .entenda__barra li{width:34px;height:5px;border-radius:5px;background:rgba(255,255,255,.2);transition:background .4s}
 .entenda__barra li.on{background:var(--azul)}
-.entenda__passos{padding:6vh 0 12vh}
-.passo{min-height:62vh;display:flex;flex-direction:column;justify-content:center;opacity:.3;transition:opacity .5s}
-.passo:first-child{min-height:48vh;justify-content:flex-start;padding-top:4vh}
+.entenda__passos{padding:24px 0 min(12vh,120px)}
+.passo{min-height:min(60vh,460px);display:flex;flex-direction:column;justify-content:center;opacity:.3;transition:opacity .5s}
+.passo:first-child{min-height:min(46vh,380px);justify-content:flex-start;padding-top:24px}
 .passo.ativo{opacity:1}
 .passo__n{color:var(--azul);font-weight:700;font-size:.92rem;margin-bottom:8px}
 .passo h3{font-size:clamp(1.6rem,3vw,2.3rem);color:#fff;margin-bottom:16px}
 .passo p{font-size:1.14rem;max-width:30em;margin:0}
 .passo strong{color:#fff}
-.alerta{margin-top:2vh;background:linear-gradient(135deg,rgba(255,93,79,.16),rgba(61,139,255,.12));border:1px solid rgba(255,93,79,.45);border-radius:var(--raio);padding:28px}
+.alerta{margin-top:16px;background:linear-gradient(135deg,rgba(255,93,79,.16),rgba(61,139,255,.12));border:1px solid rgba(255,93,79,.45);border-radius:var(--raio);padding:28px}
 .alerta h3{font-size:1.5rem;color:#fff}
 .alerta ul{margin:14px 0 22px;padding:0;list-style:none;display:grid;gap:8px}
 .alerta li{padding-left:26px;position:relative}
@@ -183,9 +183,9 @@ h1,h2,h3{font-family:var(--titulo);line-height:1.05;margin:0;letter-spacing:-.01
 @media (max-width:860px){
   .entenda__in{grid-template-columns:minmax(0,1fr);gap:0}
   .entenda__fig{top:58px;z-index:2;background:linear-gradient(var(--noite) 88%,rgba(8,26,43,0));padding:4px 0 18px}
-  .ombro{max-height:40vh}
+  .ombro{max-height:min(40vh,360px)}
   .entenda__passos{padding:2vh 0 10vh}
-  .passo,.passo:first-child{min-height:58vh;justify-content:flex-start;padding-top:2vh}
+  .passo,.passo:first-child{min-height:min(58vh,460px);justify-content:flex-start;padding-top:16px}
 }
 
 /* Onde dói */
