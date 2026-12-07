@@ -8,21 +8,21 @@ import { palco3d } from "../../tools/previa-kit/tres.js";
 function texturaGuia() {
   const c = document.createElement("canvas"); c.width = 768; c.height = 1024;
   const g = c.getContext("2d");
-  g.fillStyle = "#fbf8f1"; g.fillRect(0, 0, 768, 1024);
-  g.fillStyle = "#123c3a"; g.font = "700 54px Georgia, serif"; g.fillText("Guia do mês", 64, 120);
-  g.font = "600 30px sans-serif"; g.fillStyle = "#4f5b58"; g.fillText("Simples Nacional · vencimento dia 20", 64, 175);
-  g.strokeStyle = "rgba(18,60,58,.14)"; g.lineWidth = 3;
+  g.fillStyle = "#ffffff"; g.fillRect(0, 0, 768, 1024);
+  g.fillStyle = "#051acb"; g.font = "700 54px Georgia, serif"; g.fillText("Guia do mês", 64, 120);
+  g.font = "600 30px sans-serif"; g.fillStyle = "#4a5378"; g.fillText("Simples Nacional · vencimento dia 20", 64, 175);
+  g.strokeStyle = "rgba(5,26,203,.14)"; g.lineWidth = 3;
   for (let y = 250; y < 960; y += 58) { g.beginPath(); g.moveTo(64, y); g.lineTo(704, y); g.stroke(); }
-  g.fillStyle = "rgba(18,60,58,.22)";
+  g.fillStyle = "rgba(5,26,203,.22)";
   [[64, 290, 380], [64, 348, 300], [64, 406, 420], [64, 522, 260], [64, 580, 340], [64, 696, 300]].forEach(([x, y, w]) => g.fillRect(x, y - 22, w, 14));
-  g.fillStyle = "#123c3a"; g.font = "700 40px sans-serif"; g.fillText("Total", 64, 880); g.textAlign = "right"; g.fillText("R$ ●●●,●●", 704, 880);
+  g.fillStyle = "#051acb"; g.font = "700 40px sans-serif"; g.fillText("Total", 64, 880); g.textAlign = "right"; g.fillText("R$ ●●●,●●", 704, 880);
   const t = new CanvasTexture(c); t.colorSpace = SRGBColorSpace; t.anisotropy = 4; return t;
 }
 function texturaMarca() {
   const c = document.createElement("canvas"); c.width = 512; c.height = 512;
   const g = c.getContext("2d");
   g.translate(256, 256); g.rotate(-0.22);
-  g.strokeStyle = "#e0684b"; g.fillStyle = "#e0684b";
+  g.strokeStyle = "#ec4c4c"; g.fillStyle = "#ec4c4c";
   g.lineWidth = 16; g.beginPath(); g.arc(0, 0, 200, 0, Math.PI * 2); g.stroke();
   g.lineWidth = 6; g.beginPath(); g.arc(0, 0, 168, 0, Math.PI * 2); g.stroke();
   g.textAlign = "center"; g.textBaseline = "middle";
@@ -56,9 +56,9 @@ if (el) palco3d(el, {
 
     // carimbo
     const carimbo = new Group();
-    const laca = new MeshPhysicalMaterial({ color: 0x123c3a, roughness: 0.25, clearcoat: 1, clearcoatRoughness: 0.08 });
+    const laca = new MeshPhysicalMaterial({ color: 0x0a17a0, roughness: 0.3, clearcoat: 0.8, clearcoatRoughness: 0.1 });
     const metal = new MeshPhysicalMaterial({ color: 0xc9c2b4, metalness: 1, roughness: 0.3 });
-    const borracha = new MeshPhysicalMaterial({ color: 0xe0684b, roughness: 0.7 });
+    const borracha = new MeshPhysicalMaterial({ color: 0xec4c4c, roughness: 0.7 });
     const cabo = new Mesh(new LatheGeometry([[0, 0], [0.32, 0.02], [0.42, 0.25], [0.3, 0.6], [0.24, 1.0], [0.42, 1.35], [0.38, 1.55], [0, 1.62]].map(([x, y]) => new Vector2(x, y)), 48), laca);
     cabo.position.y = 0.62;
     const pescoco = new Mesh(new CylinderGeometry(0.2, 0.26, 0.32, 32), metal);
