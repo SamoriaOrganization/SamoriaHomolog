@@ -14,7 +14,7 @@ if (el) palco3d(el, {
     const mat = new MeshPhysicalMaterial({ color: 0x7f9c79, roughness: 0.55, envMapIntensity: 0.5, clearcoat: 0.35, clearcoatRoughness: 0.4 });
     const bola = new Mesh(geo, mat);
     grupo.add(bola);
-    const salvia = new Color(0x7f9c79), pessego = new Color(0xe39a6c), v = new Vector3();
+    const salvia = new Color(0x7f9c79), pessego = new Color(0xc9b48e), v = new Vector3();
 
     const est = { ativo: false, inicio: 0, fase: "" };
     const rotulo = document.querySelector("[data-respiro-rotulo]");

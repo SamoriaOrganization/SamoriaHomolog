@@ -2,7 +2,7 @@
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden}
 body{margin:0;font:400 1.0625rem/1.65 var(--corpo);color:var(--tinta);background:var(--fundo);overflow-x:clip}
-img{max-width:100%;display:block}
+img{max-width:100%;display:block;color:transparent}
 [hidden]{display:none!important}
 a{color:inherit}
 h1,h2,h3{font-family:var(--titulo);line-height:1.1;margin:0;text-wrap:balance}

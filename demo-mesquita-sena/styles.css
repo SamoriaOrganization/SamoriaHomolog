@@ -2,7 +2,7 @@
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden}
 body{margin:0;font:400 1.0625rem/1.65 var(--corpo);color:var(--tinta);background:var(--fundo);overflow-x:clip}
-img{max-width:100%;display:block}
+img{max-width:100%;display:block;color:transparent}
 [hidden]{display:none!important}
 a{color:inherit}
 h1,h2,h3{font-family:var(--titulo);line-height:1.1;margin:0;text-wrap:balance}
@@ -145,10 +145,10 @@ p{text-wrap:pretty}
 .palco3d .pausa3d{position:absolute;right:12px;bottom:12px;z-index:3;font:700 .82rem var(--corpo);padding:8px 14px;border-radius:999px;border:1px solid currentColor;background:rgba(0,0,0,.25);color:inherit;cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .palco3d .dica3d{position:absolute;left:12px;bottom:14px;z-index:3;margin:0;font-size:.82rem;opacity:.75;pointer-events:none}
 .palco3d:not(.com-3d) .dica3d,.palco3d:not(.com-3d) .pausa3d{display:none}
-/* ===== Mesquita & Sena · conceito "biblioteca": azul-tinta, papel-pedra e latão; sóbrio, como pede a OAB ===== */
+/* ===== Mesquita e Sena · cores da marca: preto, papel-pedra e dourado do monograma MS; sóbrio, como pede a OAB ===== */
 :root{
-  --fundo:#f3f0ea; --pedra:#e6e1d7; --tinta:#14213a; --suave:#4c5568; --latao:#b08a4a; --latao-claro:#d8b77a;
-  --acento:#d8b77a; --acento-texto:#e2c690; --hist-fundo:#14213a; --linha:rgba(20,33,58,.14);
+  --fundo:#f3f0ea; --pedra:#e6e1d7; --tinta:#151515; --suave:#58534c; --latao:#a98048; --latao-claro:#e3c58f;
+  --acento:#e3c58f; --acento-texto:#e9cf9c; --hist-fundo:#141414; --linha:rgba(21,21,21,.14);
   --titulo:"DM Serif Display",Georgia,serif; --corpo:"DM Sans",system-ui,sans-serif; --larg:1180px; --menu-fundo:#f3f0ea; --foco:#b08a4a; --raio-btn:2px;
 }
 .topo{background:rgba(243,240,234,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
@@ -159,13 +159,13 @@ p{text-wrap:pretty}
 /* abertura: foto inteira com o nome por cima */
 .hero{position:relative;min-height:calc(100svh - 96px);display:flex;align-items:flex-end;color:#fff;background:var(--tinta);overflow:hidden}
 .hero__foto{position:absolute;inset:0}
-.hero__foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,22,40,.92) 0%,rgba(14,22,40,.7) 45%,rgba(14,22,40,.15) 100%),linear-gradient(0deg,rgba(14,22,40,.8),transparent 50%)}
+.hero__foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,12,12,.92) 0%,rgba(12,12,12,.7) 45%,rgba(12,12,12,.15) 100%),linear-gradient(0deg,rgba(12,12,12,.8),transparent 50%)}
 .hero__texto{position:relative;z-index:2;max-width:1180px;width:100%;margin:0 auto;padding:clamp(40px,6vw,90px) 20px clamp(48px,7vw,96px)}
 .hero__selo{color:var(--latao-claro);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;margin:0 0 18px;display:flex;align-items:center;gap:14px}
 .hero__selo::before{content:"";width:46px;height:1px;background:currentColor}
 .hero__nome{font-size:clamp(3.4rem,10vw,8.4rem);font-weight:400;line-height:.95;letter-spacing:-.01em}
 .hero__nome em{color:var(--latao-claro);font-style:italic}
-.hero__sub{font-size:clamp(1.05rem,1.4vw,1.22rem);color:#d6dbe6;max-width:32em;margin:24px 0 0}
+.hero__sub{font-size:clamp(1.05rem,1.4vw,1.22rem);color:#d9d4cc;max-width:32em;margin:24px 0 0}
 .hero__acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 /* escritório */
 .escritorio{padding:clamp(70px,9vw,120px) 0}
@@ -179,20 +179,22 @@ p{text-wrap:pretty}
 .principios p{margin:4px 0 0;color:var(--suave)}
 .escritorio__foto{margin:0;position:relative}
 .escritorio__foto img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.escritorio__foto::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--latao);z-index:-1}
-.escritorio__foto figcaption{font-size:.85rem;color:var(--suave);margin-top:10px}
+.escritorio__foto .moldura{position:relative;display:block}
+.escritorio__foto .moldura::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--latao);z-index:-1}
+.escritorio__foto figcaption{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.escritorio__foto figcaption span{font-size:.85rem;font-weight:600;letter-spacing:.04em;color:var(--tinta);border:1px solid var(--latao);padding:6px 12px}
 /* história: pasta do processo */
-.hist{background:var(--hist-fundo);color:#cdd5e3;padding:clamp(70px,9vw,110px) 0 0;--barra-off:rgba(255,255,255,.16)}
+.hist{background:var(--hist-fundo);color:#dcd7cf;padding:clamp(70px,9vw,110px) 0 0;--barra-off:rgba(255,255,255,.16)}
 .hist__cab{padding-bottom:24px}
 .hist h2{color:#fff;font-size:clamp(2.1rem,4.4vw,3.4rem);font-weight:400}
-.hist__cab p{color:#a7b2c6;font-size:1.1rem;margin:12px 0 0}
+.hist__cab p{color:#b3ada3;font-size:1.1rem;margin:12px 0 0}
 .passo h3{color:#fff;font-weight:400}
 .pasta__fundo{fill:#8a6a35}
 .pasta__frente{fill:var(--latao)}
-.pasta__rotulo{fill:#14213a}
-.contador{fill:#14213a}
-.f rect{fill:#f7f4ee;stroke:rgba(20,33,58,.15)}
-.f text{fill:#14213a}
+.pasta__rotulo{fill:#151515}
+.contador{fill:#151515}
+.f rect{fill:#f7f4ee;stroke:rgba(21,21,21,.15)}
+.f text{fill:#151515}
 .f .linhas{stroke:#c9ccd3;stroke-width:5;stroke-linecap:round}
 .f{opacity:0;transform:translateY(-70px);transition:opacity .5s,transform .8s cubic-bezier(.16,1,.3,1)}
 .carimbo circle{fill:none;stroke:#b23a3a;stroke-width:3}
@@ -205,7 +207,7 @@ p{text-wrap:pretty}
 .pasta[data-passo="3"] .f0,.pasta[data-passo="3"] .f1,.pasta[data-passo="3"] .f2,.pasta[data-passo="3"] .f3{opacity:1;transform:none}
 .pasta[data-passo="4"] .f0,.pasta[data-passo="4"] .f1,.pasta[data-passo="4"] .f2,.pasta[data-passo="4"] .f3,.pasta[data-passo="4"] .f4{opacity:1;transform:none}
 .hist__fim{padding:10px 20px clamp(70px,9vw,110px)}
-.aviso{max-width:780px;margin:0;padding:16px 20px;border-left:3px solid var(--acento);background:rgba(255,255,255,.05);color:#b9c3d4}
+.aviso{max-width:780px;margin:0;padding:16px 20px;border-left:3px solid var(--acento);background:rgba(255,255,255,.05);color:#c4bfb6}
 /* primeira conversa */
 .conversa{padding:clamp(70px,9vw,120px) 0;background:var(--pedra)}
 .conversa__cab{max-width:720px}
@@ -216,7 +218,7 @@ p{text-wrap:pretty}
 .assuntos button::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--latao);transform:scaleX(0);transition:transform .35s cubic-bezier(.16,1,.3,1)}
 .assuntos button[aria-selected="true"]{color:var(--tinta)}
 .assuntos button[aria-selected="true"]::after{transform:none}
-.check{background:#fff;padding:clamp(22px,3vw,36px);box-shadow:0 20px 40px rgba(20,33,58,.08)}
+.check{background:#fff;padding:clamp(22px,3vw,36px);box-shadow:0 20px 40px rgba(21,21,21,.08)}
 .check__lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
 .check__lista label{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--linha);cursor:pointer;line-height:1.45}
 .check__lista input{appearance:none;flex:none;width:22px;height:22px;border:1.5px solid var(--tinta);margin:1px 0 0;display:grid;place-items:center;cursor:pointer;transition:background .2s}
@@ -243,12 +245,12 @@ p{text-wrap:pretty}
 .contato__acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .mapa{aspect-ratio:1/1;background:#ddd;filter:grayscale(.6)}
 .mapa iframe{width:100%;height:100%;border:0;display:block}
-.rodape{background:var(--tinta);color:#a7b2c6}
+.rodape{background:var(--tinta);color:#b3ada3}
 .rodape strong{color:#fff;font-family:var(--titulo);font-weight:400;font-size:1.1rem}
 .rodape__nota{opacity:.75;margin-top:12px!important}
 @media (max-width:860px){
   .hero{min-height:calc(100svh - 120px)}
-  .hero__foto::after{background:linear-gradient(0deg,rgba(14,22,40,.95) 0%,rgba(14,22,40,.75) 55%,rgba(14,22,40,.25) 100%)}
+  .hero__foto::after{background:linear-gradient(0deg,rgba(12,12,12,.95) 0%,rgba(12,12,12,.75) 55%,rgba(12,12,12,.25) 100%)}
   .hero__foto img{object-position:30% 50%}
   .escritorio__in,.contato__in{grid-template-columns:minmax(0,1fr)}
   .escritorio__foto{margin:0 0 0 14px}
@@ -270,3 +272,14 @@ p{text-wrap:pretty}
 .social svg{width:20px;height:20px;flex:none}
 .social:hover span{text-decoration:underline;text-underline-offset:4px}
 .rodape .social{margin-top:6px;color:inherit}
+/* marca: monograma MS em dourado */
+.marca svg{width:auto;height:42px}
+.marca strong{font-family:"Josefin Sans",var(--corpo);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:1rem}
+.marca small{font-family:"Josefin Sans",var(--corpo);letter-spacing:.22em;text-transform:uppercase;font-size:.66rem;color:var(--latao)}
+.hero__mono{display:block;height:clamp(70px,9vw,110px);width:auto;margin:0 0 18px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.45))}
+.hero__nome{font-family:"Josefin Sans",var(--titulo);font-weight:400;letter-spacing:.06em;text-transform:uppercase;font-size:clamp(2.6rem,7vw,6rem)}
+.hero__nome em{font-style:normal}
+.hero__assoc{margin:10px 0 0;display:flex;align-items:center;gap:14px;color:var(--latao-claro);font-family:"Josefin Sans",var(--corpo);letter-spacing:.32em;text-transform:uppercase;font-size:clamp(.7rem,1.2vw,.92rem)}
+.hero__assoc::before,.hero__assoc::after{content:"";height:1px;width:46px;background:currentColor;opacity:.7}
+.hero__selo::before{display:none}
+@media (max-width:860px){.escritorio__foto{margin:14px 0 0 14px}.hero__assoc::before,.hero__assoc::after{width:24px}}

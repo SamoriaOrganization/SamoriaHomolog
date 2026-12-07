@@ -115,3 +115,4 @@
 .social svg{width:20px;height:20px;flex:none}
 .social:hover span{text-decoration:underline;text-underline-offset:4px}
 .rodape .social{margin-top:6px;color:inherit}
+.galeria img{overflow:hidden;color:transparent;font-size:0}

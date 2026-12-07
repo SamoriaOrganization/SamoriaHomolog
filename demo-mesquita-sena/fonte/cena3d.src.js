@@ -9,8 +9,8 @@ if (el) palco3d(el, {
     const grupo = new Group();
     grupo.rotation.set(0.05, -0.35, 0);
     cena.add(grupo);
-    const latao = new MeshPhysicalMaterial({ color: 0xc69a4c, metalness: 1, roughness: 0.28, clearcoat: 0.5, clearcoatRoughness: 0.2 });
-    const escuro = new MeshPhysicalMaterial({ color: 0x1b2742, roughness: 0.35, clearcoat: 1, metalness: 0.2 });
+    const latao = new MeshPhysicalMaterial({ color: 0xc9a062, metalness: 1, roughness: 0.28, clearcoat: 0.5, clearcoatRoughness: 0.2 });
+    const escuro = new MeshPhysicalMaterial({ color: 0x181818, roughness: 0.35, clearcoat: 1, metalness: 0.2 });
 
     // base em degraus + coluna
     const base = new Mesh(new LatheGeometry([[0, 0], [1.5, 0], [1.5, 0.18], [1.1, 0.22], [1.05, 0.42], [0.5, 0.5], [0, 0.5]].map(([x, y]) => new Vector2(x, y)), 64), escuro);
