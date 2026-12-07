@@ -42,7 +42,7 @@ iniciar({
   },
   abertura(hero, desktop) {
     hero.from(".hero__foto img", { scale: 1.15, duration: 2.4, ease: "power2.out" }, 0);
-    hero.from(".hero__mono", { opacity: 0, y: 14, scale: 0.94, duration: 1.1 }, 0.25).from(".hero__assoc", { opacity: 0, letterSpacing: "0.6em", duration: 1.1 }, 0.8);
+    hero.from(".hero__assoc", { opacity: 0, letterSpacing: "0.6em", duration: 1.1 }, 0.8);
   },
   movimentos(desktop) {
     gsap.from(".principios li span", { opacity: 0, x: -14, duration: 0.6, stagger: 0.12, scrollTrigger: { trigger: ".principios", start: "top 85%", once: true } });

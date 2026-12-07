@@ -138,7 +138,7 @@ export function carregar3d(seletor, arquivo = "./cena3d.js") {
   const io = new IntersectionObserver((es) => {
     if (es.some((e) => e.isIntersecting)) {
       io.disconnect();
-      const url = new URL(arquivo, SRC_SITE).href;
+      const url = new URL(arquivo, SRC_SITE).href + new URL(SRC_SITE).search;
       import(/* @vite-ignore */ url).catch(() => el.classList.add("sem-3d"));
     }
   }, { rootMargin: "500px 0px" });
