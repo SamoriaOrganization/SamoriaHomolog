@@ -3,8 +3,8 @@ import { iniciar, gsap, $, $$, carregar3d } from "../../tools/previa-kit/kit.js"
 import { historiaCss } from "../../tools/previa-kit/historia-css.js";
 
 const SIT = {
-  abrir: { t: "Abrir a empresa do jeito certo", l: ["Conversa para entender a atividade e o faturamento esperado", "Escolha do tipo de empresa e do regime de impostos", "Registro, CNPJ, inscrições e alvará"], m: "Quero abrir uma empresa e gostaria de orientação." },
-  mei: { t: "MEI em dia, sem susto", l: ["Guia mensal e declaração anual no prazo", "Acompanhamento do limite de faturamento", "Orientação na hora de virar microempresa"], m: "Sou MEI e gostaria de ajuda com a contabilidade." },
+  abrir: { t: "Abrir o CNPJ do consultório do jeito certo", l: ["Conversa para entender sua atividade e quanto você fatura", "Escolha do tipo de empresa e do regime de impostos", "Registro, CNPJ, inscrições, alvará e emissão de notas"], m: "Sou da área da saúde e quero abrir meu CNPJ." },
+  pfpj: { t: "Pessoa física ou CNPJ: a conta certa", l: ["Simulação do imposto como pessoa física (carnê-leão) e como empresa", "No Simples, o peso da folha de pagamento muda a alíquota (fator R)", "Recomendação por escrito para você decidir com segurança"], m: "Atendo como pessoa física e quero saber se vale a pena abrir CNPJ." },
   trocar: { t: "Troca de contabilidade sem dor de cabeça", l: ["Levantamento do que já foi entregue e do que está pendente", "Pedido dos documentos ao escritório anterior", "Calendário de obrigações organizado a partir do primeiro mês"], m: "Quero trocar de contabilidade e gostaria de conversar." },
   ir: { t: "Imposto de Renda conferido", l: ["Lista dos documentos que você precisa separar", "Conferência de rendimentos, despesas e bens", "Entrega dentro do prazo e orientação sobre a restituição"], m: "Preciso declarar o Imposto de Renda e gostaria de ajuda." },
 };

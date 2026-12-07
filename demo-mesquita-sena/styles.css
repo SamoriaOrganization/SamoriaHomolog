@@ -266,3 +266,7 @@ p{text-wrap:pretty}
 .balanca__leg strong{font-family:var(--titulo);font-weight:400;font-size:2rem;color:var(--tinta);display:block;font-variant-numeric:tabular-nums}
 .balanca .pausa3d{color:var(--tinta);background:rgba(255,255,255,.6)}
 @media (max-width:860px){.conversa__in{grid-template-columns:minmax(0,1fr)}.balanca{order:-1;height:320px}.balanca__leg{top:auto;bottom:10px;left:12px;right:auto;text-align:left}.balanca__leg strong{display:inline;font-size:1.5rem;margin-right:4px}}
+.social{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700}
+.social svg{width:20px;height:20px;flex:none}
+.social:hover span{text-decoration:underline;text-underline-offset:4px}
+.rodape .social{margin-top:6px;color:inherit}

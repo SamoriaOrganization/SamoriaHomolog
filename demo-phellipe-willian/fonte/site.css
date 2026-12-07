@@ -125,3 +125,7 @@
   .mapa{aspect-ratio:4/3.4}
 }
 @media (min-width:861px) and (max-width:1100px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"texto palco" "baixo palco"}}
+.social{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700}
+.social svg{width:20px;height:20px;flex:none}
+.social:hover span{text-decoration:underline;text-underline-offset:4px}
+.rodape .social{margin-top:6px;color:inherit}

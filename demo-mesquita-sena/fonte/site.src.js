@@ -5,8 +5,9 @@ import { historiaCss } from "../../tools/previa-kit/historia-css.js";
 const LISTAS = {
   trabalho: { m: "Gostaria de conversar sobre uma questão trabalhista.", l: ["Carteira de trabalho (física ou digital)", "Contrato de trabalho, se houver", "Holerites ou comprovantes de pagamento", "Termo de rescisão e extrato do FGTS", "Conversas, e-mails ou mensagens sobre o caso", "Nome de quem pode servir de testemunha"] },
   familia: { m: "Gostaria de conversar sobre uma questão de família.", l: ["Documentos pessoais (RG e CPF)", "Certidão de casamento ou de nascimento dos filhos", "Comprovante de renda", "Lista dos bens e das dívidas do casal", "Gastos mensais dos filhos, se houver", "Decisões ou acordos anteriores"] },
-  consumidor: { m: "Gostaria de conversar sobre um problema com uma empresa.", l: ["Nota fiscal ou contrato da compra", "Número de protocolo dos atendimentos", "Conversas, e-mails e prints", "Fotos do produto ou do problema", "Faturas, boletos ou cobranças", "Comprovantes de pagamento"] },
-  imovel: { m: "Gostaria de conversar sobre um contrato ou imóvel.", l: ["Contrato assinado", "Matrícula ou escritura do imóvel", "Recibos e comprovantes de pagamento", "Notificações recebidas ou enviadas", "Conversas com a outra parte", "Documentos pessoais (RG e CPF)"] },
+  previdencia: { m: "Gostaria de conversar sobre aposentadoria ou benefício do INSS.", l: ["Documentos pessoais (RG e CPF)", "Carteiras de trabalho, inclusive as antigas", "Extrato do CNIS (pelo app Meu INSS)", "Carta de indeferimento do INSS, se houver", "Laudos e exames médicos, em caso de benefício por incapacidade", "Carnês e comprovantes de contribuição como autônomo"] },
+  sucessoes: { m: "Gostaria de conversar sobre inventário ou herança.", l: ["Certidão de óbito", "Documentos pessoais dos herdeiros", "Certidão de casamento do falecido, se houver", "Matrículas dos imóveis e documentos dos veículos", "Extratos de contas e aplicações", "Testamento, se houver"] },
+  civel: { m: "Gostaria de conversar sobre um contrato ou uma dívida.", l: ["Contrato assinado", "Boletos, faturas ou cobranças recebidas", "Recibos e comprovantes de pagamento", "Notificações recebidas ou enviadas", "Conversas, e-mails e prints com a outra parte", "Documentos pessoais (RG e CPF)"] },
 };
 
 iniciar({

@@ -111,3 +111,7 @@
   .hor__in,.contato__in{grid-template-columns:minmax(0,1fr)}
   .mapa{aspect-ratio:4/3.6;border-radius:24px}
 }
+.social{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700}
+.social svg{width:20px;height:20px;flex:none}
+.social:hover span{text-decoration:underline;text-underline-offset:4px}
+.rodape .social{margin-top:6px;color:inherit}
