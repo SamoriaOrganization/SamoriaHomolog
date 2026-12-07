@@ -24,6 +24,7 @@ A raiz (`index.html`) é só um índice com links para os sites.
 
 ## Pendências por site
 **Tem de Tudo (v3):** dados da loja em `tem-de-tudo/assets/js/config.js`. Confirmar produtos reais de cada corredor e fotos próprias.
+**Tem de Tudo · proposta comercial (07/12/2026):** `tem-de-tudo/proposta/` (noindex), em https://previa.samoria.com.br/tem-de-tudo/proposta/. Etapa 1 Combo Presença Digital R$ 897 + Etapa 2 Mercado Livre (30 produtos) R$ 900 = R$ 1.797, entrada de 50% por Pix e o resto por etapa; gestão mensal (R$ 700) e plano do site (R$ 89) aparecem só como opcionais. Pendente: Samuel decidir quem fotografa os produtos e o prazo da Etapa 2.
 
 **João e Maria:** WhatsApp (64) 99942-1583 e Instagram @joao_e_maria_kids_3r já são os reais da loja. Os horários de atendimento (seg–sex 8h–18h, sáb 8h–12h) e as descrições dos looks são sugestões: confirmar com a loja. Para trocar o número, procurar `5564999421583` na pasta `joao-e-maria/`. A página `joao-e-maria/natal.html` traz a galeria de Natal; depois das festas, basta remover o link do menu e o aviso do topo.
 **Malu Store:** loja de moda e beleza da mesma dona do João e Maria (mesma porta, duas fachadas); os dois sites se ligam. O WhatsApp usa o link da bio do Instagram (`wa.link/2fs8kd`); trocar por `wa.me/55DDDNÚMERO` quando o número for confirmado, para ter mensagem pronta e mostrar o número na tela. Horário aparece como "consulte pelo WhatsApp" até a loja confirmar. Sem fotos por enquanto: as do Instagram são de campanhas das marcas; pedir fotos próprias da loja e da fachada.
