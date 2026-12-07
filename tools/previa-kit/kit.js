@@ -129,3 +129,18 @@ export function iniciar(cfg) {
   addEventListener("load", () => ScrollTrigger.refresh());
   return { linkWa };
 }
+
+const SRC_SITE = (document.currentScript && document.currentScript.src) || location.href;
+// carrega a cena 3D (cena3d.js) só quando o palco se aproxima da tela
+export function carregar3d(seletor, arquivo = "./cena3d.js") {
+  const el = document.querySelector(seletor);
+  if (!el) return;
+  const io = new IntersectionObserver((es) => {
+    if (es.some((e) => e.isIntersecting)) {
+      io.disconnect();
+      const url = new URL(arquivo, SRC_SITE).href;
+      import(/* @vite-ignore */ url).catch(() => el.classList.add("sem-3d"));
+    }
+  }, { rootMargin: "500px 0px" });
+  io.observe(el);
+}

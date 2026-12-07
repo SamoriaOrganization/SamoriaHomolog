@@ -1,0 +1,113 @@
+/* ===== Studio Oral Gold · conceito "joalheria": espresso escuro, marfim do esmalte e ouro como único acento; brilho contido ===== */
+:root{
+  --fundo:#faf7f1; --marfim:#f1ebe0; --tinta:#1c1714; --suave:#5c534b; --espresso:#1c1714; --ouro:#c9a24a; --ouro-claro:#e6c77d;
+  --acento:#c9a24a; --acento-texto:#e6c77d; --hist-fundo:#1c1714; --linha:rgba(28,23,20,.12);
+  --titulo:"Marcellus",Georgia,serif; --corpo:"Outfit",system-ui,sans-serif; --larg:1180px; --menu-fundo:#1c1714; --foco:#c9a24a; --raio-btn:999px;
+}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.registro{background:#120f0d;color:#b9ab95}
+.topo{background:rgba(28,23,20,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#f1ebe0;border-bottom:1px solid rgba(201,162,74,.25)}
+.marca{color:var(--ouro-claro)}
+.marca strong{color:#fff;font-weight:400;letter-spacing:.04em}
+.menu-btn{color:#f1ebe0}
+@media (max-width:860px){.menu a:not(.btn){border-color:rgba(255,255,255,.1)}}
+.btn--linha{border-color:var(--ouro);color:var(--ouro-claro)}
+.btn--linha:hover{background:var(--ouro);color:var(--espresso)}
+/* abertura escura com o dente 3D */
+.hero{background:radial-gradient(120% 90% at 75% 45%,#3a2e24 0%,#1c1714 60%);color:#f1ebe0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:20px;min-height:calc(100svh - 130px);padding:clamp(30px,5vw,60px) max(20px,calc((100vw - 1180px)/2 + 20px));overflow:hidden}
+.hero__selo{margin:0 0 22px}
+.status{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:.92rem;padding:7px 14px;border-radius:999px;border:1px solid rgba(201,162,74,.4)}
+.status::before{content:"";width:9px;height:9px;border-radius:50%;background:#8a8078}
+.status.aberto::before{background:#4cd17f;box-shadow:0 0 0 4px rgba(76,209,127,.2);animation:pisca 2.4s ease-in-out infinite}
+@keyframes pisca{50%{box-shadow:0 0 0 8px rgba(76,209,127,0)}}
+@media (prefers-reduced-motion:reduce){.status.aberto::before{animation:none}}
+.hero__nome{font-size:clamp(2.6rem,5.6vw,5rem);font-weight:400;line-height:1.02;color:#fff}
+.hero__nome em{font-style:normal;color:var(--ouro-claro);background:linear-gradient(100deg,#b8892e,#f3dc9b 45%,#b8892e 70%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero__sub{font-size:clamp(1.05rem,1.4vw,1.2rem);color:#cdc2b3;max-width:31em;margin:22px 0 0}
+.hero__acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero__palco{height:min(72svh,620px);color:#cdc2b3}
+.hero__palco .reserva{padding:12%}
+/* clínica */
+.clinica{padding:clamp(70px,9vw,120px) 0;background:var(--fundo)}
+.clinica h2{font-size:clamp(2.1rem,4.2vw,3.4rem);font-weight:400}
+.clinica__sub{color:var(--suave);font-size:1.1rem;margin:10px 0 0}
+.procura{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.procura button{font:600 1rem var(--corpo);padding:11px 20px;border-radius:999px;border:1px solid var(--linha);background:#fff;color:var(--tinta);cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.procura button:hover{border-color:var(--ouro);transform:translateY(-2px)}
+.procura button[aria-pressed="true"]{background:var(--espresso);color:var(--ouro-claro);border-color:var(--espresso)}
+.procura__saida{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:22px;padding:18px 20px;border-radius:22px;background:var(--marfim)}
+.balao-msg{margin:0;flex:1 1 260px;font-family:var(--titulo);font-size:1.25rem}
+.balao-msg span{display:inline-block}
+.balao-msg.troca span{animation:entra .4s cubic-bezier(.16,1,.3,1)}
+@keyframes entra{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.nota{font-size:.88rem;color:var(--suave);margin:10px 0 0}
+.galeria{display:grid;grid-template-columns:1.2fr .9fr 1fr;gap:14px;margin-top:44px;align-items:end;max-width:980px}
+.galeria figure{margin:0}
+.galeria img{width:100%;aspect-ratio:3/4;max-height:420px;object-fit:cover;border-radius:200px 200px 18px 18px;background:var(--marfim)}
+.galeria figure:nth-child(2) img{aspect-ratio:1/1;border-radius:18px}
+.galeria figcaption{font-size:.92rem;color:var(--suave);margin-top:10px}
+/* trilho horizontal: a cárie */
+.carie{background:var(--espresso);color:#d9cfc1;padding:clamp(70px,9vw,110px) 0 clamp(50px,6vw,80px);overflow:hidden}
+.carie h2{color:#fff;font-size:clamp(2.1rem,4.4vw,3.4rem);font-weight:400}
+.carie__cab p{color:#b5a898;font-size:1.1rem;margin:12px 0 0}
+.trilho{margin-top:36px}
+.faixa{list-style:none;margin:0;padding:0 max(20px,calc((100vw - 1180px)/2 + 20px));display:flex;gap:20px;width:max-content}
+.card{width:min(340px,78vw);flex:none;background:#2a221d;border:1px solid rgba(201,162,74,.18);border-radius:26px;padding:22px 24px 26px}
+.card .dente{width:100%;height:210px;margin-bottom:8px}
+.card__n{margin:0;color:var(--ouro-claro);font-weight:600;font-size:.88rem}
+.card h3{color:#fff;font-weight:400;font-size:1.5rem;margin:4px 0 8px}
+.card p:last-child{margin:0;color:#cbbfaf;font-size:1rem}
+.dente .esmalte{fill:#f4efe6}.dente .dentina{fill:#e8d7b2}.dente .polpa{fill:#e79a93}.dente .raiz{fill:#e2cfa6}
+.dente .canal{fill:none}
+.dente .carie{fill:#5a3b22}
+.dente .inflama{fill:#d33f37;opacity:.85}
+.d0 .carie{fill:#fff;opacity:.9;stroke:#d9cdb8}
+.dente .resina{fill:#efe6d2;stroke:var(--ouro);stroke-width:2.5;stroke-dasharray:4 3}
+.dente .brilho{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;opacity:.8}
+.dente .canal-cheio{stroke:#f0c46a;stroke-width:7;stroke-linecap:round}
+.dente .coroa{fill:#f8f4ec;stroke:var(--ouro);stroke-width:2.5}
+.trilho__barra{max-width:1140px;margin:26px auto 0;height:3px;background:rgba(255,255,255,.12);border-radius:3px;overflow:hidden;width:calc(100% - 40px)}
+.trilho__barra i{display:block;height:100%;background:var(--ouro);transform-origin:left;transform:scaleX(0)}
+.carie .aviso{max-width:780px;margin:28px 0 0;padding:16px 20px;border-left:3px solid var(--ouro);background:rgba(255,255,255,.05);color:#bfb3a3}
+.trilho.livre{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding-bottom:6px}
+.trilho.livre .card{scroll-snap-align:center}
+/* horários */
+.horarios{padding:clamp(70px,9vw,120px) 0;background:var(--marfim)}
+.hor__in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.horarios h2{font-size:clamp(2.1rem,4.2vw,3.4rem);font-weight:400}
+.hor__agora{margin:16px 0}
+.hor__agora .status{border-color:var(--linha);color:var(--tinta)}
+.horarios .hor__in>div>p:last-child{color:var(--suave);font-size:1.08rem}
+.semana{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;background:#fff;border-radius:22px;overflow:hidden}
+.semana th,.semana td{padding:14px 22px;text-align:left;border-bottom:1px solid var(--linha);font-weight:400}
+.semana td{text-align:right;color:var(--suave)}
+.semana tr:last-child th,.semana tr:last-child td{border-bottom:0}
+.semana tr.hoje{background:var(--espresso);color:#fff}
+.semana tr.hoje th{color:var(--ouro-claro);font-weight:600}
+.semana tr.hoje td{color:#fff}
+/* contato */
+.contato{padding:clamp(70px,9vw,120px) 0}
+.contato__in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.contato h2{font-size:clamp(2.1rem,4.2vw,3.4rem);font-weight:400}
+.contato__txt>p{font-size:1.1rem;color:var(--suave);margin:14px 0 0}
+.contato .btn--linha{color:var(--tinta);border-color:var(--tinta)}
+.contato .btn--linha:hover{background:var(--tinta);color:#fff}
+.dados{display:grid;gap:18px;margin:26px 0 0;padding:22px 0;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.dados dt{font-weight:600;font-size:.9rem;color:#9a7a30}
+.dados dd{margin:4px 0 0}
+.contato__acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.mapa{border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:4/4.6;background:#ddd}
+.mapa iframe{width:100%;height:100%;border:0;display:block}
+.rodape{background:var(--espresso);color:#b5a898}
+.rodape strong{color:var(--ouro-claro);font-family:var(--titulo);font-weight:400;font-size:1.1rem}
+.rodape__nota{opacity:.75;margin-top:12px!important}
+@media (max-width:860px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:24px;gap:0}
+  .hero__palco{order:-1;height:34svh;min-height:240px}
+  .hero__nome{font-size:clamp(2.2rem,10vw,3rem)}
+  .galeria{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:30px}
+  .galeria img,.galeria figure:nth-child(2) img{aspect-ratio:3/4.2;border-radius:90px 90px 12px 12px}
+  .galeria figcaption{font-size:.78rem;line-height:1.3}
+  .hor__in,.contato__in{grid-template-columns:minmax(0,1fr)}
+  .mapa{aspect-ratio:4/3.6;border-radius:24px}
+}

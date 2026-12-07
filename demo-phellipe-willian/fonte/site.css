@@ -1,0 +1,127 @@
+/* ===== Dr. Phellipe Willian · conceito "alívio": anil profundo, areia e o vermelho da dor que vira verde-menta ===== */
+:root{
+  --fundo:#f7f3ec; --areia:#ece4d6; --tinta:#1b2140; --suave:#525a75; --anil:#1f2a55; --dor:#e2483d; --menta:#3bb39a;
+  --acento:#3bb39a; --acento-texto:#6fd4bd; --hist-fundo:#1f2a55; --linha:rgba(27,33,64,.13);
+  --titulo:"Sora",system-ui,sans-serif; --corpo:"Figtree",system-ui,sans-serif; --larg:1180px; --menu-fundo:#f7f3ec; --foco:#e2483d; --raio-btn:999px;
+}
+.registro{background:var(--anil);color:#cfd5ee}
+.topo{background:rgba(247,243,236,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.marca{color:var(--anil)}
+.marca strong{font-weight:700;font-size:1rem}
+.btn--linha{border-color:var(--anil);color:var(--anil)}
+.btn--linha:hover{background:var(--anil);color:#fff}
+/* abertura: o segmento da coluna em 3D é o centro da página */
+.hero{background:radial-gradient(90% 70% at 50% 55%,#2c3a78 0%,#1f2a55 55%,#161e3f 100%);color:#e6e9f7;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:"texto palco baixo";align-items:center;gap:clamp(16px,3vw,40px);min-height:calc(100svh - 130px);padding:clamp(30px,4vw,56px) max(20px,calc((100vw - 1280px)/2 + 20px))}
+.hero__texto{grid-area:texto}
+.hero__palco{grid-area:palco;height:min(70svh,600px);color:#cfd5ee}
+.hero__palco .reserva{padding:14%}
+.hero__baixo{grid-area:baixo}
+.hero__selo{display:flex;align-items:center;gap:10px;color:#a9b2d6;font-weight:700;font-size:.9rem;margin:0 0 18px}
+.hero__selo i{width:10px;height:10px;border-radius:50%;background:var(--menta);box-shadow:0 0 0 5px rgba(59,179,154,.25)}
+.hero__nome{font-size:clamp(2rem,3.4vw,3.1rem);font-weight:700;letter-spacing:-.03em;color:#fff}
+.hero__sub{font-size:1.05rem;color:#b9c0de;margin:18px 0 0}
+.troca-hernia{display:inline-grid;grid-template-columns:1fr 1fr;background:rgba(255,255,255,.08);border-radius:999px;padding:5px;gap:4px}
+.troca-hernia button{font:700 .95rem var(--corpo);border:0;border-radius:999px;padding:11px 16px;background:none;color:#cfd5ee;cursor:pointer;transition:background .3s,color .3s}
+.troca-hernia button[aria-pressed="true"]{background:#fff;color:var(--anil)}
+.troca-hernia button[data-h="1"][aria-pressed="true"]{background:var(--dor);color:#fff}
+.hero__legenda{min-height:5.2em;margin:16px 0 0;color:#cfd5ee;font-size:1.02rem}
+.hero__acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.hero .btn--linha{border-color:#cfd5ee;color:#fff}
+.hero .btn--linha:hover{background:#fff;color:var(--anil)}
+/* história: coluna no centro, texto alternando */
+.hist{background:var(--hist-fundo);color:#cfd5ee;padding:clamp(70px,9vw,110px) 0 0;--barra-off:rgba(255,255,255,.16)}
+.hist__cab{padding-bottom:24px;text-align:center}
+.hist h2{color:#fff;font-size:clamp(2rem,4.2vw,3.2rem);font-weight:700;letter-spacing:-.02em}
+.hist__cab p{color:#a9b2d6;font-size:1.1rem;margin:12px 0 0}
+.passo h3{color:#fff;font-weight:700;letter-spacing:-.01em}
+.espinha .musculo rect{fill:rgba(59,179,154,.0);stroke:rgba(255,255,255,.08);stroke-width:2;transition:fill .6s,stroke .6s}
+.espinha .disco{fill:#7f8bbd;transition:fill .5s}
+.espinha .nucleo{fill:#c6cbe6;transition:fill .5s,transform .6s;transform-box:fill-box;transform-origin:center}
+.espinha .hernia{fill:var(--dor);opacity:0;transform:translateX(-18px);transform-box:fill-box;transition:opacity .5s,transform .7s cubic-bezier(.16,1,.3,1)}
+.espinha .nervo{stroke:#e9d9a6;stroke-width:5;transition:stroke .5s}
+.espinha .dor{stroke:var(--dor);stroke-width:9;stroke-dasharray:100;stroke-dashoffset:100;opacity:.55;transition:stroke-dashoffset 1.1s ease,opacity .5s}
+.espinha .lupa{fill:none;stroke:#fff;stroke-width:3;opacity:0;transform:scale(.6);transform-box:fill-box;transform-origin:30% 30%;transition:opacity .4s,transform .6s cubic-bezier(.34,1.56,.64,1)}
+.espinha .rotulos{fill:#a9b2d6}
+.espinha[data-passo="1"] .hernia,.espinha[data-passo="2"] .hernia,.espinha[data-passo="3"] .hernia{opacity:1;transform:none}
+.espinha:is([data-passo="1"],[data-passo="2"],[data-passo="3"]) .disco--alvo{fill:#c45a5a}
+.espinha:is([data-passo="2"],[data-passo="3"]) .nervo--alvo{stroke:var(--dor)}
+.espinha:is([data-passo="2"],[data-passo="3"]) .dor{stroke-dashoffset:0}
+.espinha[data-passo="3"] .lupa{opacity:1;transform:none}
+.espinha[data-passo="4"] .hernia{opacity:.35;transform:translateX(-12px) scale(.6)}
+.espinha[data-passo="4"] .nervo--alvo{stroke:var(--menta)}
+.espinha[data-passo="4"] .musculo rect{fill:rgba(59,179,154,.25);stroke:var(--menta)}
+.hist__fim{padding:10px 20px clamp(70px,9vw,110px)}
+.aviso{max-width:780px;margin:0 auto;padding:16px 20px;border-left:3px solid var(--acento);background:rgba(255,255,255,.05);color:#b9c0de}
+@media (min-width:861px){
+  .hist--coluna .hist__in{grid-template-columns:minmax(0,1fr) minmax(0,360px) minmax(0,1fr);gap:40px}
+  .hist--coluna .hist__fig{grid-column:2;grid-row:1}
+  .hist--coluna .hist__passos{grid-column:1 / -1;grid-row:1}
+  .hist--coluna .passo{width:calc((100% - 440px)/2)}
+  .hist--coluna .passo:nth-child(even){margin-left:auto;text-align:left}
+  .hist--coluna .passo:nth-child(odd){text-align:right}
+  .hist--coluna .passo:nth-child(odd) p{margin-left:auto}
+  .hist--coluna.pin .passo:nth-child(even){left:auto;right:0}
+  .hist--coluna.pin .passo:nth-child(odd){left:0;right:auto}
+  .hist--coluna.pin .hist__passos{pointer-events:none}
+  .hist--coluna.pin .hist__fig{z-index:2}
+}
+/* onde dói */
+.onde{padding:clamp(70px,9vw,120px) 0;background:var(--fundo)}
+.onde__in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,80px);align-items:center}
+.corpo-wrap{background:var(--areia);border-radius:40px;padding:30px;display:grid;place-items:center}
+.corpo{width:100%;max-width:280px;height:auto}
+.silhueta{fill:#cdbfa8}
+.zona{fill:var(--dor);opacity:.0;cursor:pointer;transition:opacity .35s}
+.zona:hover{opacity:.25}
+.zona.on{opacity:.85;animation:pulsa 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulsa{50%{transform:scale(1.12);opacity:.6}}
+@media (prefers-reduced-motion:reduce){.zona.on{animation:none}}
+.onde h2{font-size:clamp(2.2rem,4.4vw,3.6rem);font-weight:700;letter-spacing:-.03em;color:var(--anil)}
+.onde__txt>p{color:var(--suave);font-size:1.1rem;margin:10px 0 0}
+.zonas-btn{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.zonas-btn button{font:700 .95rem var(--corpo);padding:10px 16px;border-radius:999px;border:1.5px solid var(--linha);background:#fff;color:var(--tinta);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.zonas-btn button[aria-pressed="true"]{background:var(--dor);border-color:var(--dor);color:#fff}
+.resposta{margin-top:22px;background:#fff;border-radius:24px;padding:24px 26px;box-shadow:0 18px 40px rgba(31,42,85,.1)}
+.resposta__t{font-size:1.4rem;color:var(--anil)}
+.resposta__x{color:var(--suave);margin:10px 0 18px}
+.resposta.troca>*{animation:entra .45s cubic-bezier(.16,1,.3,1) both}
+@keyframes entra{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.alerta{margin:18px 0 0;padding:14px 18px;border-radius:16px;background:#fde9e6;color:#7a1f18;font-size:.95rem}
+/* tratamento */
+.tratamento{padding:clamp(70px,9vw,120px) 0;background:var(--areia)}
+.trat__in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.trat__foto{margin:0;border-radius:40px 40px 40px 0;overflow:hidden;aspect-ratio:4/3.6}
+.trat__foto img{width:100%;height:100%;object-fit:cover}
+.tratamento h2{font-size:clamp(2rem,4vw,3.2rem);font-weight:700;letter-spacing:-.03em;color:var(--anil)}
+.etapas{list-style:none;counter-reset:e;margin:28px 0 0;padding:0}
+.etapas li{counter-increment:e;display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 14px;padding:16px 0;border-top:1px solid var(--linha)}
+.etapas li::before{content:counter(e);grid-row:span 2;width:40px;height:40px;border-radius:50%;background:var(--anil);color:#fff;display:grid;place-items:center;font:700 1rem var(--titulo)}
+.etapas b{font-family:var(--titulo);color:var(--anil)}
+.etapas span{color:var(--suave)}
+.trat__nota{font-size:.9rem;color:var(--suave);margin:14px 0 0}
+/* contato */
+.contato{padding:clamp(70px,9vw,120px) 0}
+.contato__in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.contato h2{font-size:clamp(2rem,4vw,3.2rem);font-weight:700;letter-spacing:-.03em;color:var(--anil)}
+.contato__txt>p{font-size:1.1rem;color:var(--suave);margin:14px 0 0}
+.dados{display:grid;gap:18px;margin:26px 0 0;padding:22px 0;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.dados dt{font-weight:700;font-size:.9rem;color:var(--dor)}
+.dados dd{margin:4px 0 0}
+.contato__acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.mapa{border-radius:32px;overflow:hidden;aspect-ratio:1/1;background:#ddd}
+.mapa iframe{width:100%;height:100%;border:0;display:block}
+.rodape{background:var(--anil);color:#a9b2d6}
+.rodape strong{color:#fff}
+.rodape__nota{opacity:.75;margin-top:12px!important}
+@media (max-width:860px){
+  .hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"texto" "palco" "baixo";min-height:0;padding-top:28px;padding-bottom:48px;gap:8px}
+  .hero__palco{height:40svh;min-height:260px}
+  .hero__nome{font-size:clamp(1.8rem,8vw,2.4rem)}
+  .hero__legenda{min-height:0}
+  .hist__cab{text-align:left}
+  .onde__in,.trat__in,.contato__in{grid-template-columns:minmax(0,1fr)}
+  .corpo-wrap{padding:16px;border-radius:28px}
+  .corpo{max-width:190px}
+  .mapa{aspect-ratio:4/3.4}
+}
+@media (min-width:861px) and (max-width:1100px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"texto palco" "baixo palco"}}
