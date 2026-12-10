@@ -1,6 +1,6 @@
 #!/bin/sh
-# uso: sh ferro-lento/fonte/build.sh  (precisa de: npm i three esbuild em /tmp/t3)
-# gera styles.css e site.js (Three.js embutido) e versiona os arquivos no index.html
+# uso: sh ferro-lento/fonte/build.sh  (precisa de: npm i esbuild em /tmp/t3)
+# gera styles.css e site.js e versiona os arquivos no index.html
 set -e
 D="$(dirname "$0")/.."
 cp "$D/fonte/site.css" "$D/styles.css"
