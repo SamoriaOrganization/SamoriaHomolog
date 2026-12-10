@@ -13,6 +13,7 @@ Repositório com os sites de demonstração para o comércio local. Cada site é
 | Malu Store · versão 2 (carrossel e fotos) | `malu-store-v2/` | https://previa.samoria.com.br/malu-store-v2/ |
 | Aires & Fonseca Inteligência Contábil | `aires-e-fonseca/` | https://previa.samoria.com.br/aires-e-fonseca/ |
 | Aires & Fonseca (institucional) | `aires-e-fonseca-institucional/` | https://previa.samoria.com.br/aires-e-fonseca-institucional/ |
+| Ferro Lento · vitrine cinematográfica para o Instagram (marca fictícia) | `ferro-lento/` | https://previa.samoria.com.br/ferro-lento/ |
 
 A raiz (`index.html`) é só um índice com links para os sites.
 
@@ -34,6 +35,8 @@ A raiz (`index.html`) é só um índice com links para os sites.
 **Malu Store · versão 2:** opção com carrossel de destaques, categorias com foto, inspirações e pagamento/entrega. Tem `noindex` (é alternativa à versão 1). **Fictícios, a confirmar com a loja:** horário (seg–sex 8h–18h, sáb 8h–13h), Pix/crédito em até 3x/débito/dinheiro, entrega no mesmo dia em Três Ranchos até as 15h, envio pelos Correios, sacolinha condicional e troca em 7 dias. Fotos do Pexels (licença livre, carregadas direto de images.pexels.com); trocar por fotos da loja quando houver. O WhatsApp é configurado em `script.js` (`WA_NUMERO`).
 
 **Aires & Fonseca (institucional):** versão multipágina (início, serviços, sobre, contato, guias da escala 5x2 e da Reforma Tributária, com calculadoras). Os textos de serviços, "Sobre nós" e dos sócios são sugestões/fictícios para apresentação. Os guias refletem a situação em **17/11/2026** (EC 141/2026, liminar do STF de 12/11/2026 ainda sujeita a referendo do Plenário, alíquota da CBS a ser fixada pelo Senado até 15/12/2026): revisar a cada mudança. Divisores 210/200 e o efeito do 2º DSR sobre comissões são entendimentos, ainda sem regulamentação. Mesmo endereço da rua pendente da versão simples.
+
+**Ferro Lento (10/12/2026):** vitrine para o perfil de Instagram sobre IA, não é cliente. Marca, cutelaria, especificações e textos são **fictícios** (avisado no rodapé e na virada final). Faca 3D em Three.js guiada pela rolagem (barra em brasa → forja com faíscas → têmpera → damasco revelado → fio → cabo de pau-ferro), HUD de cinema e seção final "Corta." que revela que tudo foi feito com IA. Fonte em `ferro-lento/fonte/` (`cena.src.js`, `site.src.js`, `site.css`); gerar com `sh ferro-lento/fonte/build.sh`. O botão do Instagram só aparece quando `PERFIL_INSTAGRAM` for preenchido em `site.src.js`. `?gravar` na URL libera o modo de gravação quadro a quadro (usado para o vídeo do Reel). Sem card no índice da raiz.
 
 ## Demos da prospecção
 Antes de montar: procurar o Instagram da empresa e do dono e conferir a bio e o link da bio (site próprio = lead descartado; Linktree e WhatsApp não contam). Toda prévia leva o Instagram no contato e no rodapé. Pasta `demo-<nome-do-negocio>/`, com `<meta name="robots" content="noindex">` e o aviso de prévia. **Não** adicionar card no `index.html` da raiz. Apagar a pasta após 30 dias sem resposta.
