@@ -7,6 +7,8 @@
   /* Cabeçalho, barra de progresso e leve paralaxe da foto da loja */
   const photo = document.querySelector(".about-photo");
   const pimg = photo && photo.querySelector("img");
+  const lake = document.querySelector(".lake");
+  const lakeImg = lake && lake.querySelector(".lake-photo img");
   let ticking = false;
   const update = () => {
     ticking = false;
@@ -14,10 +16,13 @@
     const max = root.scrollHeight - window.innerHeight;
     root.style.setProperty("--prog", max > 0 ? (y / max).toFixed(4) : 0);
     if (header) header.classList.toggle("is-scrolled", y > 24);
-    if (pimg && !reduce) {
-      const r = photo.getBoundingClientRect();
-      const c = (r.top + r.height / 2 - window.innerHeight / 2) / window.innerHeight; // -1..1
-      pimg.style.setProperty("--py", Math.max(-1, Math.min(1, c)) * -14 + "px");
+    if (!reduce) {
+      [[pimg, photo, 14], [lakeImg, lake, 40]].forEach(([img, box, amp]) => {
+        if (!img || !box) return;
+        const r = box.getBoundingClientRect();
+        const c = (r.top + r.height / 2 - window.innerHeight / 2) / window.innerHeight; // -1..1
+        img.style.setProperty("--py", Math.max(-1, Math.min(1, c)) * -amp + "px");
+      });
     }
   };
   window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });

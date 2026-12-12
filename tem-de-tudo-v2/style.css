@@ -130,9 +130,7 @@ h2 { font-size: clamp(2.1rem, 5.2vw, 3.7rem); font-weight: 800; }
   .tile { min-height: 0; }
   .tile--agro { grid-column: span 4; grid-row: span 2; }
   .tile--ferr { grid-column: span 2; grid-row: span 2; }
-  .tile--elet { grid-column: span 2; }
-  .tile--moto { grid-column: span 2; }
-  .tile--pool { grid-column: span 2; }
+  .tile--constr, .tile--elet, .tile--pesca, .tile--moto, .tile--nautica, .tile--pool { grid-column: span 2; }
 }
 
 /* ---------- Orçamento ---------- */
@@ -217,3 +215,25 @@ h2 { font-size: clamp(2.1rem, 5.2vw, 3.7rem); font-weight: 800; }
   .brand-text strong { white-space: normal; font-size: 1rem; }
   .brand-text strong i { display: block; }
 }
+
+/* ---------- Etiquetas nos cards ---------- */
+.tags { list-style: none; margin: .7rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .35rem; }
+.tags li { font-size: .78rem; font-weight: 700; padding: .25rem .65rem; border-radius: 999px; background: rgba(255, 255, 255, .16); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .3); }
+@media (hover: hover) and (min-width: 700px) {
+  .tile .tags { opacity: 0; transform: translateY(10px); transition: opacity var(--t-ui) ease, transform var(--t-ui) var(--ease); }
+  .tile:hover .tags, .tile:focus-visible .tags { opacity: 1; transform: none; }
+}
+
+/* ---------- Faixa do lago ---------- */
+.lake { position: relative; overflow: hidden; color: #fff; isolation: isolate; padding: clamp(5rem, 14vw, 10rem) 0; background: var(--indigo-deep); }
+.lake-photo { position: absolute; inset: -6% 0; z-index: -2; }
+.lake-photo img { width: 100%; height: 100%; object-fit: cover; transform: translateY(var(--py, 0px)); will-change: transform; }
+.lake::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(20, 26, 82, .88), rgba(20, 26, 82, .45) 70%, rgba(138, 58, 124, .3)); }
+.lake-copy { max-width: 46rem; }
+.lake-copy h2 { margin-bottom: 1.8rem; }
+
+/* ---------- Rodapé: navegação ---------- */
+.foot-nav { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-bottom: .6rem; }
+.foot-nav a { color: #fff; font-weight: 700; text-decoration: none; padding: .5rem 0; min-height: 44px; display: inline-flex; align-items: center; }
+.foot-nav a:hover { color: var(--sun); }
+@media (prefers-reduced-motion: reduce) { .lake-photo img { transform: none; } }
